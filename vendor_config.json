@@ -1054,5 +1054,19 @@
     "shipping_payment_researched": "2026-11-28",
     "code_disclosure": "I earn a commission on purchases made with my code or link. Research use only. Not for human consumption.",
     "code_discount_pct": 10
+  },
+  "Pristine Peptide": {
+    "status": "approved",
+    "site_url": "https://pristinepeptide.com",
+    "tracking_type": "link_plus_code",
+    "affiliate_link_base": "https://pristinepeptide.com/?coupon=DISCOUNTS",
+    "affiliate_path_suffix": null,
+    "promo_code": "DISCOUNTS",
+    "payment_methods": null,
+    "payment_note": "Prices in USD, before shipping and tax, default size per product on 2026-11-30. The site does not list its payment methods publicly. Bundle discounts (2 pack 5% off up to 10 pack 20% off) and sitewide sale offers are not in these prices. Our code DISCOUNTS applies through the referral link; the discount amount is not published.",
+    "shipping_info": "United States and U.S. territories only (no international shipping). FedEx 2nd Day Air, free on orders over $200. Same-day dispatch before 2 PM Eastern, shipped from Miami, Florida.",
+    "shipping_payment_researched": "2026-11-30",
+    "code_disclosure": "I earn a commission on purchases made with my code or link. Research use only. Not for human consumption.",
+    "code_discount_pct": null
   }
 }
