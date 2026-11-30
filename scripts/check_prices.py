@@ -330,6 +330,12 @@ VENDORS = {
                                   # /product/<slug> pages are allowed. Sizes can't be pinned by URL, so only each
                                   # product's default (first JSON-LD offer) size is listed.
     },
+    "Pristine Peptide": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-11-30",
+        "robots_allows": True,   # confirmed: robots.txt "User-agent: *" is Allow: / and disallows only /checkout, /account
+                                  # and /woo-status; /product/<slug> pages are allowed. Only each product's default
+                                  # (first JSON-LD variant) size is listed, on the plain product URL.
+    },
     "Certa Peptides": {
         "robots_checked_by": "Grok for Jackson, 2026-10-28",
         "robots_allows": True,   # confirmed: robots.txt is "Allow: /" and disallows only /api/, /checkout, /cart,
