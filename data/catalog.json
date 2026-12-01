@@ -655,7 +655,8 @@
         "Unyx Peptides": 59.99,
         "PepMarket": 44.99,
         "Dynamite Research Peptides": 29.99,
-        "Lyra Vital": 39.0
+        "Lyra Vital": 39.0,
+        "Nura Peptide": 33.0
       },
       "lowest": 14.99,
       "notes": null,
@@ -676,7 +677,8 @@
         "Unyx Peptides": "https://unyxpeptides.com/product/dsip-delta-sleep-inducing-peptide/",
         "PepMarket": "https://www.pepmarket.net/product/dsip",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/dsip",
-        "Lyra Vital": "https://lyravital.com/product/dsip"
+        "Lyra Vital": "https://lyravital.com/product/dsip",
+        "Nura Peptide": "https://nurapeptide.com/p/dsip"
       },
       "category": "Neuropeptide Analogues"
     },
@@ -1194,7 +1196,8 @@
         "Peptixa Labs": 46.75,
         "Dynamite Research Peptides": 44.99,
         "TrustedPeps": 30,
-        "Lyra Vital": 49.0
+        "Lyra Vital": 49.0,
+        "Nura Peptide": 45.0
       },
       "lowest": 25.25,
       "notes": null,
@@ -1241,7 +1244,8 @@
         "Peptixa Labs": "https://peptixalabs.com/product/kpv-10mg/",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/kpv",
         "TrustedPeps": "https://trustedpeps.us/product/kpv-10mg-2/",
-        "Lyra Vital": "https://lyravital.com/product/kpv"
+        "Lyra Vital": "https://lyravital.com/product/kpv",
+        "Nura Peptide": "https://nurapeptide.com/p/kpv"
       },
       "category": "Thymosin, BPC-157 & Peptide Fragments"
     },
@@ -1351,7 +1355,8 @@
         "TrustedPeps": 30,
         "V8 Peptides": 55.0,
         "Lyra Vital": 49.0,
-        "Pristine Peptide": 50.0
+        "Pristine Peptide": 50.0,
+        "Nura Peptide": 45.0
       },
       "lowest": 27.55,
       "notes": null,
@@ -1403,7 +1408,8 @@
         "TrustedPeps": "https://trustedpeps.us/product/mots-c-10mg/",
         "V8 Peptides": "https://v8peptides.com/products/mots-c",
         "Lyra Vital": "https://lyravital.com/product/mots-c",
-        "Pristine Peptide": "https://pristinepeptide.com/product/mots-c"
+        "Pristine Peptide": "https://pristinepeptide.com/product/mots-c",
+        "Nura Peptide": "https://nurapeptide.com/p/mots-c"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -1543,7 +1549,8 @@
         "Unyx Peptides": 90,
         "Optimum ReGen Peptides": 48.3,
         "PepMarket": 69.99,
-        "Lyra Vital": 59.0
+        "Lyra Vital": 59.0,
+        "Nura Peptide": 65.0
       },
       "lowest": 30.52,
       "notes": null,
@@ -1586,7 +1593,8 @@
         "Unyx Peptides": "https://unyxpeptides.com/product/nad-plus/",
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/nad-500",
         "PepMarket": "https://www.pepmarket.net/product/nad-plus",
-        "Lyra Vital": "https://lyravital.com/product/nad-plus"
+        "Lyra Vital": "https://lyravital.com/product/nad-plus",
+        "Nura Peptide": "https://nurapeptide.com/p/nad-plus"
       },
       "noCode": {
         "JD BioWorks": true
@@ -1635,7 +1643,8 @@
         "Voltera Sciences": 39.19,
         "Dynamite Research Peptides": 29.99,
         "V8 Peptides": 60.0,
-        "Lyra Vital": 44.0
+        "Lyra Vital": 44.0,
+        "Nura Peptide": 40.0
       },
       "lowest": 22.07,
       "notes": null,
@@ -1674,7 +1683,8 @@
         "Voltera Sciences": "https://volterasciences.com/product/pt-141/",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/pt-141",
         "V8 Peptides": "https://v8peptides.com/products/pt-141",
-        "Lyra Vital": "https://lyravital.com/product/pt-141"
+        "Lyra Vital": "https://lyravital.com/product/pt-141",
+        "Nura Peptide": "https://nurapeptide.com/p/pt-141"
       },
       "category": "Melanocortin & HPG-Axis Compounds"
     },
@@ -1726,7 +1736,8 @@
         "Dynamite Research Peptides": 59.99,
         "TrustedPeps": 30,
         "Molequa": 35.9,
-        "V8 Peptides": 59.0
+        "V8 Peptides": 59.0,
+        "Nura Peptide": 45.0
       },
       "lowest": 20.99,
       "notes": null,
@@ -1772,7 +1783,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/selank",
         "TrustedPeps": "https://trustedpeps.us/product/selank-10mg-2/",
         "Molequa": "https://molequa.com/en/peptidy/selank/",
-        "V8 Peptides": "https://v8peptides.com/products/selank"
+        "V8 Peptides": "https://v8peptides.com/products/selank",
+        "Nura Peptide": "https://nurapeptide.com/p/selank-lyophilized"
       },
       "category": "Neuropeptide Analogues"
     },
@@ -1821,7 +1833,8 @@
         "Dynamite Research Peptides": 59.99,
         "TrustedPeps": 30,
         "Molequa": 35.9,
-        "Lyra Vital": 49.0
+        "Lyra Vital": 49.0,
+        "Nura Peptide": 45.0
       },
       "lowest": 20.84,
       "notes": null,
@@ -1864,7 +1877,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/semax",
         "TrustedPeps": "https://trustedpeps.us/product/semax-10mg/",
         "Molequa": "https://molequa.com/en/peptidy/semax/",
-        "Lyra Vital": "https://lyravital.com/product/semax"
+        "Lyra Vital": "https://lyravital.com/product/semax",
+        "Nura Peptide": "https://nurapeptide.com/p/semax-lyophilized"
       },
       "category": "Neuropeptide Analogues"
     },
@@ -2026,7 +2040,8 @@
         "Ascension Peptides": 71,
         "Voltera Sciences": 41.99,
         "Dynamite Research Peptides": 126.99,
-        "Lyra Vital": 59.0
+        "Lyra Vital": 59.0,
+        "Nura Peptide": 65.0
       },
       "lowest": 30.0,
       "notes": null,
@@ -2053,7 +2068,8 @@
         "Ascension Peptides": "https://ascensionpeptides.com/product/thymosin-alpha-1-10mg/",
         "Voltera Sciences": "https://volterasciences.com/product/thymosin-alpha-1-10mg/",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/ta1",
-        "Lyra Vital": "https://lyravital.com/product/thymosin-alpha-1"
+        "Lyra Vital": "https://lyravital.com/product/thymosin-alpha-1",
+        "Nura Peptide": "https://nurapeptide.com/p/thymosin-alpha-1"
       },
       "category": "Thymosin, BPC-157 & Peptide Fragments"
     },
@@ -2176,7 +2192,8 @@
         "Voltera Sciences": 34.99,
         "Dynamite Research Peptides": 63.99,
         "V8 Peptides": 60.0,
-        "Lyra Vital": 44.0
+        "Lyra Vital": 44.0,
+        "Nura Peptide": 40.0
       },
       "lowest": 34.5,
       "notes": null,
@@ -2204,7 +2221,8 @@
         "Voltera Sciences": "https://volterasciences.com/product/aod-9604/",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/aod9604",
         "V8 Peptides": "https://v8peptides.com/products/aod-9604",
-        "Lyra Vital": "https://lyravital.com/product/aod-9604"
+        "Lyra Vital": "https://lyravital.com/product/aod-9604",
+        "Nura Peptide": "https://nurapeptide.com/p/aod-9604"
       },
       "category": "Incretin & Metabolic-Pathway Compounds"
     },
@@ -2347,7 +2365,8 @@
         "PrymaLab": 38.99,
         "Blackline Scientific": 65,
         "PepMarket": 54.99,
-        "Dynamite Research Peptides": 101.99
+        "Dynamite Research Peptides": 101.99,
+        "Nura Peptide": 55.0
       },
       "lowest": 33.99,
       "notes": null,
@@ -2365,7 +2384,8 @@
         "PrymaLab": "https://prymalab.net/product/cjc-1295-dac-5mg-peptide/?attribute_package=Vial&attribute_purchase-type=One-time+Purchase",
         "Blackline Scientific": "https://blacklinescientific.com/products/cjc-with-dac-5mg",
         "PepMarket": "https://www.pepmarket.net/product/cjc-1295-dac",
-        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/cjc-1295-with-dac"
+        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/cjc-1295-with-dac",
+        "Nura Peptide": "https://nurapeptide.com/p/cjc-1295-with-dac"
       }
     },
     {
@@ -2595,7 +2615,8 @@
         "Optimum ReGen Peptides": 27.6,
         "Dynamite Research Peptides": 34.99,
         "Lyra Vital": 39.0,
-        "Pristine Peptide": 50.0
+        "Pristine Peptide": 50.0,
+        "Nura Peptide": 40.0
       },
       "lowest": 23.68,
       "notes": null,
@@ -2626,7 +2647,8 @@
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/epithalon",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/epitalon",
         "Lyra Vital": "https://lyravital.com/product/epitalon",
-        "Pristine Peptide": "https://pristinepeptide.com/product/epithalon"
+        "Pristine Peptide": "https://pristinepeptide.com/product/epithalon",
+        "Nura Peptide": "https://nurapeptide.com/p/epitalon"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -2804,7 +2826,8 @@
         "PepMarket": 59.99,
         "Voltera Sciences": 34.99,
         "Dynamite Research Peptides": 44.99,
-        "V8 Peptides": 58.0
+        "V8 Peptides": 58.0,
+        "Nura Peptide": 45.0
       },
       "lowest": 34.99,
       "notes": null,
@@ -2839,7 +2862,8 @@
         "PepMarket": "https://www.pepmarket.net/product/ipamorelin",
         "Voltera Sciences": "https://volterasciences.com/product/ipamorelin-10mg/",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/ipamorelin",
-        "V8 Peptides": "https://v8peptides.com/products/ipamorelin-10mg"
+        "V8 Peptides": "https://v8peptides.com/products/ipamorelin-10mg",
+        "Nura Peptide": "https://nurapeptide.com/p/ipamorelin"
       }
     },
     {
@@ -2940,7 +2964,8 @@
         "Stealth Research Labs": 59.99,
         "Unyx Peptides": 55,
         "V8 Peptides": 50.0,
-        "Pristine Peptide": 55.0
+        "Pristine Peptide": 55.0,
+        "Nura Peptide": 45.0
       },
       "lowest": 29.99,
       "notes": null,
@@ -2955,7 +2980,8 @@
         "Stealth Research Labs": "https://stealthresearchlabs.com/product/sermorelin/?attribute_pa_size=5mg",
         "Unyx Peptides": "https://unyxpeptides.com/product/sermorelin/",
         "V8 Peptides": "https://v8peptides.com/products/sermorelin",
-        "Pristine Peptide": "https://pristinepeptide.com/product/sermorelin"
+        "Pristine Peptide": "https://pristinepeptide.com/product/sermorelin",
+        "Nura Peptide": "https://nurapeptide.com/p/sermorelin"
       }
     },
     {
@@ -3031,7 +3057,8 @@
         "BioLongevity Labs": 74.97,
         "Ascension Peptides": 52,
         "Voltera Sciences": 37.09,
-        "Lyra Vital": 49.0
+        "Lyra Vital": 49.0,
+        "Nura Peptide": 49.0
       },
       "lowest": 33.12,
       "notes": null,
@@ -3049,7 +3076,8 @@
         "BioLongevity Labs": "https://biolongevitylabs.com/product/5-amino-1mq-10mg/",
         "Ascension Peptides": "https://ascensionpeptides.com/product/5-amino-1mq-10-mg/",
         "Voltera Sciences": "https://volterasciences.com/product/5-amino-1mq-10mg/",
-        "Lyra Vital": "https://lyravital.com/product/5-amino-1mq"
+        "Lyra Vital": "https://lyravital.com/product/5-amino-1mq",
+        "Nura Peptide": "https://nurapeptide.com/p/5-amino-1mq"
       }
     },
     {
@@ -3939,7 +3967,8 @@
         "Dynamite Research Peptides": 40.49,
         "TrustedPeps": 30,
         "Molequa": 35.9,
-        "V8 Peptides": 54.0
+        "V8 Peptides": 54.0,
+        "Nura Peptide": 40.0
       },
       "lowest": 21.05,
       "notes": null,
@@ -3983,7 +4012,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/melanotan-2",
         "TrustedPeps": "https://trustedpeps.us/product/mt2-10mg-2/",
         "Molequa": "https://molequa.com/en/peptidy/melanotan-ii/",
-        "V8 Peptides": "https://v8peptides.com/products/mt-2"
+        "V8 Peptides": "https://v8peptides.com/products/mt-2",
+        "Nura Peptide": "https://nurapeptide.com/p/melanotan-ii"
       }
     },
     {
@@ -4042,7 +4072,8 @@
         "BioLongevity Labs": 119.97,
         "Unyx Peptides": 79.99,
         "Optimum ReGen Peptides": 48.3,
-        "Dynamite Research Peptides": 42.49
+        "Dynamite Research Peptides": 42.49,
+        "Nura Peptide": 60.0
       },
       "lowest": 39.99,
       "notes": null,
@@ -4061,7 +4092,8 @@
         "BioLongevity Labs": "https://biolongevitylabs.com/product/blend-bpc157-tb500-10mg-blend/",
         "Unyx Peptides": "https://unyxpeptides.com/product/bpc-157-tb-500-blend/",
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/bpc157-tb500-5mg-5mg",
-        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/wolverine-blend"
+        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/wolverine-blend",
+        "Nura Peptide": "https://nurapeptide.com/p/bpc-157-tb-500-blend"
       }
     },
     {
@@ -4175,7 +4207,8 @@
         "Voltera Sciences": 62.99,
         "V8 Peptides": 105.0,
         "Lyra Vital": 99.0,
-        "Pristine Peptide": 115.0
+        "Pristine Peptide": 115.0,
+        "Nura Peptide": 90.0
       },
       "lowest": 48.41,
       "notes": null,
@@ -4218,7 +4251,8 @@
         "Voltera Sciences": "https://volterasciences.com/product/bpc-157-10mg-ghk-cu-50mg-tb-500/",
         "V8 Peptides": "https://v8peptides.com/products/ghk-cu-bpc-157-tb-500-glow-stack",
         "Lyra Vital": "https://lyravital.com/product/glow-blend",
-        "Pristine Peptide": "https://pristinepeptide.com/product/glow"
+        "Pristine Peptide": "https://pristinepeptide.com/product/glow",
+        "Nura Peptide": "https://nurapeptide.com/p/glow"
       }
     },
     {
@@ -4263,7 +4297,8 @@
         "Voltera Sciences": 81.19,
         "V8 Peptides": 152.0,
         "Lyra Vital": 124.0,
-        "Pristine Peptide": 135.0
+        "Pristine Peptide": 135.0,
+        "Nura Peptide": 109.0
       },
       "lowest": 62.22,
       "notes": null,
@@ -4305,7 +4340,8 @@
         "Voltera Sciences": "https://volterasciences.com/product/klow-80mg/",
         "V8 Peptides": "https://v8peptides.com/products/klow-stack",
         "Lyra Vital": "https://lyravital.com/product/klow-blend",
-        "Pristine Peptide": "https://pristinepeptide.com/product/klow"
+        "Pristine Peptide": "https://pristinepeptide.com/product/klow",
+        "Nura Peptide": "https://nurapeptide.com/p/klow"
       }
     },
     {
@@ -4411,7 +4447,8 @@
         "Optimum ReGen Peptides": 24.15,
         "Dynamite Research Peptides": 54.49,
         "Lyra Vital": 38.0,
-        "Pristine Peptide": 45.0
+        "Pristine Peptide": 45.0,
+        "Nura Peptide": 25.0
       },
       "lowest": 17.99,
       "notes": null,
@@ -4431,7 +4468,8 @@
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/tb-500",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/tb500",
         "Lyra Vital": "https://lyravital.com/product/tb-500",
-        "Pristine Peptide": "https://pristinepeptide.com/product/tb-500"
+        "Pristine Peptide": "https://pristinepeptide.com/product/tb-500",
+        "Nura Peptide": "https://nurapeptide.com/p/tb-500"
       }
     },
     {
@@ -4745,7 +4783,8 @@
         "Peptixa Labs": 106.24,
         "Dynamite Research Peptides": 96.49,
         "V8 Peptides": 77.0,
-        "Lyra Vital": 64.0
+        "Lyra Vital": 64.0,
+        "Nura Peptide": 70.0
       },
       "lowest": 48.99,
       "notes": null,
@@ -4789,7 +4828,8 @@
         "Peptixa Labs": "https://peptixalabs.com/product/tesamorelin-10mg/",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/tesamorelin",
         "V8 Peptides": "https://v8peptides.com/products/tesamorelin",
-        "Lyra Vital": "https://lyravital.com/product/tesamorelin"
+        "Lyra Vital": "https://lyravital.com/product/tesamorelin",
+        "Nura Peptide": "https://nurapeptide.com/p/tesamorelin"
       }
     },
     {
