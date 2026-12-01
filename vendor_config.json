@@ -1072,15 +1072,15 @@
   "Nura Peptide": {
     "status": "approved",
     "site_url": "https://nurapeptide.com",
-    "tracking_type": "link",
+    "tracking_type": "link_plus_code",
     "affiliate_link_base": "https://nurapeptide.com/?ref=discountpeptides-b5d52d8c",
     "affiliate_path_suffix": null,
-    "promo_code": null,
+    "promo_code": "DISCOUNTS",
     "payment_methods": null,
-    "payment_note": "Prices in USD, list price before shipping and tax, default size per product on 2026-12-01. The site was running a one-day 20% off sitewide sale (code SAVE20) that day; it is not in these prices. The site does not list its payment methods publicly.",
+    "payment_note": "Prices in USD, list price before shipping and tax, default size per product on 2026-12-01. Our code DISCOUNTS is 20% off. The site was running a one-day 20% off sitewide sale (code SAVE20) that day; it is not in these prices. Separate site offers, SAVE40 (40% off) and a 4+ vial bundle (40% off), are also not in these prices. The site does not list its payment methods publicly.",
     "shipping_info": "United States only, shipped from Florida. Insured FedEx 2nd Day Air $12, free on orders of $250 or more; Express Overnight $60. Orders placed before 3 PM Eastern Monday to Friday ship the same day, with tracking.",
     "shipping_payment_researched": "2026-12-01",
-    "code_disclosure": "I earn a commission when you use my link. For laboratory research use only. Not for human or veterinary use.",
-    "code_discount_pct": null
+    "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
+    "code_discount_pct": 20
   }
 }
