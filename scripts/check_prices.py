@@ -336,6 +336,13 @@ VENDORS = {
                                   # and /woo-status; /product/<slug> pages are allowed. Only each product's default
                                   # (first JSON-LD variant) size is listed, on the plain product URL.
     },
+    "Nura Peptide": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-01",
+        "robots_allows": True,   # confirmed: robots.txt "User-agent: *" is Allow: / (content signals: search=yes,
+                                  # ai-train=no); /p/<slug> pages are allowed. Named AI crawlers (ClaudeBot, GPTBot and
+                                  # others) are disallowed; this checker is a plain price reader, not one of those.
+                                  # Only each product's default (first JSON-LD offer) size is listed.
+    },
     "Certa Peptides": {
         "robots_checked_by": "Grok for Jackson, 2026-10-28",
         "robots_allows": True,   # confirmed: robots.txt is "Allow: /" and disallows only /api/, /checkout, /cart,
