@@ -53,29 +53,9 @@
       "source": "https://veratisbio.com",
       "start": null,
       "verified": "2026-11-05"
-    },
-    {
-      "code": null,
-      "combines_with_our_code": false,
-      "end": "2026-12-01T05:59:00Z",
-      "exclusions": "No percent codes stack that week; the free bottles replace the code discount, but our code DISCOUNTPEPTIDES and link still credit us. Reconstitution Solution does not count toward the bottles and is never the free one. Free bottles replace the usual $300 reward. Free shipping over $150 and the free Reconstitution Solution at $200 still apply.",
-      "gives": "Black Friday week (Mon Nov 23 – Mon Nov 30, 11:59 PM Central): a free bottle on every order. 1–2 bottles: free GHK-CU 50mg in the box. 3 bottles: lowest-priced bottle free. 5 bottles: the 2 lowest-priced free. Up to 2 free bottles per order.",
-      "source": "hello@veratisbio.com emails \"Your Black Friday kit: a free bottle on every order\" (2026-11-18 22:00Z) and \"Black Friday is a free bottle week\" (2026-11-12 22:00Z), and https://ecedvgkylilvrxbjoren.supabase.co/storage/v1/object/public/brand-assets/partner/veratis-black-friday-partner-guide.pdf",
-      "start": "2026-11-23T06:00:00Z",
-      "verified": "2026-11-23"
     }
   ],
   "Voltera Sciences": [
-    {
-      "code": null,
-      "combines_with_our_code": true,
-      "end": "2026-12-01T07:59:00Z",
-      "exclusions": "Bac Water is excluded from BOGO. Gifts and the in-price extra 10% end Nov 30 at 11:59 PM PST.",
-      "gives": "Cyber Monday, last day: free gifts that stack (Tier 1 at $150+, Tier 1 + Tier 2 at $300+, all three tiers at $500+; gifts must be selected in the cart) and an extra 10% off sitewide already in prices. Our code DISCOUNTS still takes an extra 10% (max 50% total discount). Extra 5% off with Zelle, Venmo or Cash App. Ends Mon Nov 30 at 11:59 PM PST.",
-      "source": "partnership@volterasciences.com email, subject \"Re: Black Friday is live: our biggest sale ever\", 2026-11-30 14:08Z (gmail id 1a22cc9523d47d4e): today is the last day for free gifts and the extra 10% off, which end tonight at 11:59 PM PST; BOGO sitewide (for every 2 items, 1 is free) will stay in place after today; nothing is added automatically, items must be added in pairs of 2 and the lower-priced item in each pair is free; free gifts must be selected in the cart; the partner code still works on top (max 50% total discount). Bac Water exclusion from the 2026-11-27 14:34Z email in the same thread (gmail id 1a21d7fd14738a39).",
-      "start": "2026-11-13T15:48:00Z",
-      "verified": "2026-11-30"
-    },
     {
       "code": null,
       "combines_with_our_code": true,
@@ -85,62 +65,6 @@
       "source": "partnership@volterasciences.com email, subject \"Re: Black Friday is live: our biggest sale ever\", 2026-11-30 14:08Z (gmail id 1a22cc9523d47d4e): today is the last day for free gifts and the extra 10% off, which end tonight at 11:59 PM PST; BOGO sitewide (for every 2 items, 1 is free) will stay in place after today; nothing is added automatically, items must be added in pairs of 2 and the lower-priced item in each pair is free; free gifts must be selected in the cart; the partner code still works on top (max 50% total discount). Bac Water exclusion from the 2026-11-27 14:34Z email in the same thread (gmail id 1a21d7fd14738a39).",
       "start": "2026-11-13T15:48:00Z",
       "verified": "2026-11-30"
-    }
-  ],
-  "Helion Research": [
-    {
-      "code": null,
-      "combines_with_our_code": false,
-      "end": "2026-12-01T07:59:00Z",
-      "exclusions": "stacking the 20% code on 2-vial orders (the free vial replaces the 20% code discount; it doesn't stack)",
-      "gives": "Buy 1, get 1 free through Nov 30",
-      "source": "Helion Research email to discountspeptides@gmail.com, subject \"Helion is buy 1, get 1 free all November\", 2026-11-09 23:49Z, which states the order is still credited at our usual commission",
-      "start": "2026-11-09T23:49:00Z",
-      "verified": "2026-11-10"
-    }
-  ],
-  "Ares Research": [
-    {
-      "code": null,
-      "combines_with_our_code": false,
-      "end": "2026-11-28T07:59:00Z",
-      "exclusions": "Select vials only. One discount per order; the cart applies whichever saves more.",
-      "gives": "Buy 1, Get 1 Free on select peptide vials (mix and match, up to 5 free vials per order). Ends Fri Nov 27 at 11:59pm PT.",
-      "source": "Ares Research Affiliate Team email to discountspeptides@gmail.com, subject \"Last day: Buy 1, Get 1 Free ends tonight\", 2026-11-27 14:02Z (gmail id 1a21d50d7da15afd), and Ares Research Support email \"Last day: Buy 1, Get 1 Free\", 2026-11-27 13:08Z (gmail id 1a21d1f31d757854). They state Buy 1, Get 1 Free on select peptide vials (mix and match, up to 5 free per order) ends tonight at 11:59pm PT; 30% off every peptide vial and HGH continues through Monday; sale items are 35% off when paying with crypto; every order placed with code DISCOUNTS or the link is credited, and during the sale the cart applies whichever discount saves the buyer more.",
-      "start": "2026-11-23T14:00:00Z",
-      "verified": "2026-11-27"
-    },
-    {
-      "code": null,
-      "combines_with_our_code": false,
-      "end": "2026-12-01T07:59:00Z",
-      "exclusions": "One discount per order; the cart applies whichever saves more. Crypto 35% applies to sale items only.",
-      "gives": "30% off every peptide vial and HGH, and 35% off sale items when paying with crypto, through Mon Nov 30 at 11:59pm PT.",
-      "source": "Ares Research Affiliate Team email to discountspeptides@gmail.com, subject \"Cyber Monday is live: the last day of the sale\", 2026-11-30 14:04Z (gmail id 1a22cc5b345a7562), and Ares Research Support email \"Cyber Monday: Buy 1, Get 1 Free is back\", 2026-11-30 14:16Z (gmail id 1a22cd057678d9af). They state Buy 1, Get 1 Free on select peptide vials is back for today only until 11:59pm PT; 30% off every peptide vial and HGH ends tonight at 11:59pm PT; 35% off sale items when paying with crypto; prices go back to normal tomorrow; every order placed with code DISCOUNTS or the link is credited, and the cart applies whichever discount saves the buyer more.",
-      "start": "2026-11-23T14:00:00Z",
-      "verified": "2026-11-30"
-    },
-    {
-      "code": "DISCOUNTS",
-      "combines_with_our_code": false,
-      "end": "2026-12-01T07:59:00Z",
-      "exclusions": "Select vials only. One discount per order; the cart applies whichever saves more.",
-      "gives": "Cyber Monday: Buy 1, Get 1 Free on select peptide vials, today only (ends Mon Nov 30 at 11:59pm PT). Use code DISCOUNTS or our link https://aresresearchlab.com/black-friday?ref=DISCOUNTS.",
-      "source": "Ares Research Affiliate Team email to discountspeptides@gmail.com, subject \"Cyber Monday is live: the last day of the sale\", 2026-11-30 14:04Z (gmail id 1a22cc5b345a7562), and Ares Research Support email \"Cyber Monday: Buy 1, Get 1 Free is back\", 2026-11-30 14:16Z (gmail id 1a22cd057678d9af). They state Buy 1, Get 1 Free on select peptide vials is back for today only until 11:59pm PT; 30% off every peptide vial and HGH ends tonight at 11:59pm PT; 35% off sale items when paying with crypto; prices go back to normal tomorrow; every order placed with code DISCOUNTS or the link is credited, and the cart applies whichever discount saves the buyer more.",
-      "start": "2026-11-30T08:00:00Z",
-      "verified": "2026-11-30"
-    }
-  ],
-  "Orbitrex Peptide": [
-    {
-      "code": null,
-      "combines_with_our_code": false,
-      "end": "2026-11-27T04:59:00Z",
-      "exclusions": "Not all products are 30% off. Our code DISCOUNTS gives 10% off during the sale (live code boosts paused); the email does not say whether it stacks on discounted items. Doorbuster deals on Nov 27 are separate and not included. GLP products excluded from our listing.",
-      "gives": "Black Friday (Nov 19–26): up to 30% off sitewide, applied automatically, no sale code needed. Not all products are 30% off.",
-      "source": "accounts@orbitrexpeptide.is email (reply-to affiliates@orbitrexpeptide.com), subject \"Orbitrex announcement: Hey team,\", 2026-11-19 13:08Z",
-      "start": "2026-11-19T05:00:00Z",
-      "verified": "2026-11-23"
     }
   ],
   "Axovera Labs": [
@@ -153,6 +77,18 @@
       "source": "axoveralabs.com partner email \"The holiday sale is live: here's what to share\" (2026-11-24)",
       "start": "2026-11-24T05:00:00Z",
       "verified": "2026-11-24"
+    }
+  ],
+  "Offline Peptides": [
+    {
+      "code": "DISCOUNTS10",
+      "combines_with_our_code": true,
+      "end": "2027-01-01T05:59:00Z",
+      "exclusions": "New customers only, first order. From Jan 1 our code and link give 15% off the first order and 10% off every order after that.",
+      "gives": "New customers who use our code or link get 35% off their first order through Dec 31, 11:59 PM CT",
+      "source": "https://offlinepeptides.com",
+      "start": "2026-12-01T15:27:00Z",
+      "verified": "2026-12-01"
     }
   ],
   "_readme": "Vendor-run sale promos shown on suppliers.html as a 'Vendor sale' row, separate from our affiliate code (vendor_config.json promo_code stays OUR code). Format: {\"<vendor>\": [{\"code\": \"WEBACK30\", \"gives\": \"30% off\", \"start\": null, \"end\": null, \"exclusions\": null, \"combines_with_our_code\": null, \"source\": \"midwestpeptide.com homepage banner\", \"verified\": \"2026-09-30\"}]}. Fill fields ONLY from the vendor's own site, terms, or email; leave a field null when unconfirmed. A sale with a past 'end' (UTC, YYYY-MM-DDTHH:MM:SSZ) is hidden automatically at render time, like price_overrides expiry. Embedded into suppliers.html as const VENDOR_SALES by scripts/sync_vendor_config.py. Jackson approves every entry before it is added."
