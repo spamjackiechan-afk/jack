@@ -4,6 +4,8 @@
 /methodology.html /about 301
 
 # Compound pages: index.html draws /peptides/<slug> from the same data (200 = rewrite, URL stays).
+# functions/peptides/[slug].js now answers these first, so each page arrives with its own
+# title and canonical link. This rule is the fallback if that Function is ever removed.
 /peptides/* /index.html 200
 
 # The reconstitution calculator was removed (Oct 2026). Send old links home.
