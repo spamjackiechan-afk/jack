@@ -1082,5 +1082,25 @@
     "shipping_payment_researched": "2026-12-01",
     "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
     "code_discount_pct": 20
+  },
+  "Inspira Peptides": {
+    "status": "not_applied",
+    "site_url": "https://v0-inspira-peptides.vercel.app",
+    "tracking_type": null,
+    "affiliate_link_base": null,
+    "promo_code": null,
+    "payment_methods": null,
+    "shipping_info": "Free shipping on orders over $150; cold-chain shipping available on vials and nasal sprays. USA made, third-party tested.",
+    "shipping_payment_researched": "2026-12-04",
+    "extra_links": [
+      {
+        "label": "COA & Testing",
+        "url": "https://v0-inspira-peptides.vercel.app/coa"
+      },
+      {
+        "label": "Full Catalog",
+        "url": "https://v0-inspira-peptides.vercel.app/catalog"
+      }
+    ]
   }
 }
