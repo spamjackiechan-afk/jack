@@ -1,6 +1,6 @@
 /*
  * Shared scroll-reveal transitions and desktop sticky header polish
- * for Discount Peptides (index, suppliers, about, privacy).
+ * for Discount Peptides (index, suppliers, about, privacy). (v2)
  */
 (function () {
   var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

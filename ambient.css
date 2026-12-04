@@ -1,6 +1,7 @@
 /*
  * Ambient botanical-emerald molecular backdrop shared across every page.
  * Harmonizes with the Bacola-inspired deep forest-emerald palette (#07140F).
+ * v2 — unified sticky nav + scroll-reveal transitions.
  */
 .ambient-background {
   position: fixed;
