@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T19:03:18Z",
+  "checked_at": "2026-12-05T19:05:25Z",
   "results": {
     "Royal Peptides": {
       "5-Amino-1MQ Capsules | Vial | 50mg": {
@@ -130,7 +130,7 @@
       },
       "Thymosin Alpha-1 | Vial | single vial (dose unconfirmed)": {
         "url": "https://royal-peptides.com/shop/thymosin-alpha-1-ta-1-10mg-kit/",
-        "price": 55.0,
+        "price": 65.0,
         "regular_price": null,
         "error": null
       },
@@ -201,7 +201,7 @@
       },
       "Semaglutide | Vial | 5mg": {
         "url": "https://royal-peptides.com/shop/semaglutide-vial/?attribute_pa_choose-an-option=5mg",
-        "price": 45.0,
+        "price": 40.0,
         "regular_price": null,
         "error": null
       },
@@ -705,7 +705,7 @@
       },
       "NAD+ | Vial | 500mg": {
         "url": "https://alpha-peptides.com/product/nad/",
-        "price": 30.52,
+        "price": 59.39,
         "regular_price": null,
         "error": null
       },
@@ -897,7 +897,7 @@
       },
       "Cagrilintide | Vial | 5mg/10mg": {
         "url": "https://alpha-peptides.com/product/cagrilintide/",
-        "price": 56.99,
+        "price": 95.99,
         "regular_price": null,
         "error": null
       }
@@ -1405,78 +1405,93 @@
       },
       "BPC-157 | Vial | 5mg": {
         "url": "https://offlinepeptides.com/product/bpc-157/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 31.0,
+        "regular_price": null,
+        "error": null
       },
       "BPC-157 | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/bpc-157/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 31.0,
+        "regular_price": null,
+        "error": null
       },
       "Epitalon | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/epithalon/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 29.0,
+        "regular_price": null,
+        "error": null
       },
       "GHK-Cu (Copper Peptide) | Vial | 50mg": {
         "url": "https://offlinepeptides.com/product/ghk-cu/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 29.0,
+        "regular_price": null,
+        "error": null
       },
       "GHK-Cu (Copper Peptide) | Vial | 100mg": {
         "url": "https://offlinepeptides.com/product/ghk-cu/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 29.0,
+        "regular_price": null,
+        "error": null
       },
       "MOTS-C | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/mots-c/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 39.0,
+        "regular_price": null,
+        "error": null
       },
       "MOTS-C | Vial | 40mg": {
         "url": "https://offlinepeptides.com/product/mots-c/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 39.0,
+        "regular_price": null,
+        "error": null
       },
       "TB-500 | Vial | 5mg": {
         "url": "https://offlinepeptides.com/product/tb-500/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 29.0,
+        "regular_price": null,
+        "error": null
       },
       "TB-500 | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/tb-500/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 29.0,
+        "regular_price": null,
+        "error": null
       },
       "DSIP | Vial | 5mg": {
         "url": "https://offlinepeptides.com/product/dsip/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 29.0,
+        "regular_price": null,
+        "error": null
       },
       "GLOW Blend (GHK-Cu/BPC-157/TB-500) | Vial | 70mg": {
         "url": "https://offlinepeptides.com/product/glow-blend/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 89.0,
+        "regular_price": null,
+        "error": null
       },
       "Ipamorelin | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/ipamorelin/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 49.0,
+        "regular_price": null,
+        "error": null
       },
       "Kisspeptin | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/kisspeptin/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 49.0,
+        "regular_price": null,
+        "error": null
       },
       "KLOW (BPC-157/TB-500/GHK-Cu/KPV) | Vial | 80mg": {
         "url": "https://offlinepeptides.com/product/klow-bpc-157-tb-500-ghk-cu-kpv/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 99.0,
+        "regular_price": null,
+        "error": null
       },
       "KPV | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/kpv/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 39.0,
+        "regular_price": null,
+        "error": null
       },
       "LL-37 | Vial | 5mg": {
         "url": "https://offlinepeptides.com/product/ll-37/",
@@ -1485,18 +1500,21 @@
       },
       "NAD+ | Vial | 500mg": {
         "url": "https://offlinepeptides.com/product/nad/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 59.0,
+        "regular_price": null,
+        "error": null
       },
       "Selank | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/selank/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 29.0,
+        "regular_price": null,
+        "error": null
       },
       "Semax | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/semax/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 29.0,
+        "regular_price": null,
+        "error": null
       },
       "SNAP-8 | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/snap-8/",
@@ -1505,13 +1523,15 @@
       },
       "Thymosin Alpha-1 | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/thymosin-alpha-1/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 49.0,
+        "regular_price": null,
+        "error": null
       },
       "VIP (Vasoactive Intestinal Peptide) | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/vip/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "price": 49.0,
+        "regular_price": null,
+        "error": null
       }
     },
     "Orbitrex Peptide": {
@@ -1719,7 +1739,7 @@
       },
       "Cagrilintide | Vial | 5mg": {
         "url": "https://mylumeralabs.com/product/cagrilintide",
-        "price": 68.99,
+        "price": 64.93,
         "regular_price": null,
         "error": null
       },
@@ -1767,7 +1787,7 @@
       },
       "Retatrutide | Vial | 10mg": {
         "url": "https://mylumeralabs.com/product/glp-3rt",
-        "price": 68.99,
+        "price": 64.93,
         "regular_price": null,
         "error": null
       },
