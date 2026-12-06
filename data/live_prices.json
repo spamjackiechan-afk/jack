@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T19:05:25Z",
+  "checked_at": "2026-12-06T18:56:22Z",
   "results": {
     "Royal Peptides": {
       "5-Amino-1MQ Capsules | Vial | 50mg": {
@@ -663,7 +663,7 @@
       },
       "Glutathione | Vial | 1500mg": {
         "url": "https://alpha-peptides.com/product/glutathione/",
-        "price": 36.83,
+        "price": 46.52,
         "regular_price": null,
         "error": null
       },
@@ -705,7 +705,7 @@
       },
       "NAD+ | Vial | 500mg": {
         "url": "https://alpha-peptides.com/product/nad/",
-        "price": 59.39,
+        "price": 74.63,
         "regular_price": null,
         "error": null
       },
@@ -741,7 +741,7 @@
       },
       "Thymosin Alpha-1 | Vial | 10mg": {
         "url": "https://alpha-peptides.com/product/thymosin-alpha-1/",
-        "price": 41.44,
+        "price": 50.42,
         "regular_price": null,
         "error": null
       },
@@ -879,13 +879,13 @@
       },
       "TB-500 | Vial | TB-500 10mg": {
         "url": "https://alpha-peptides.com/product/tb-500/",
-        "price": 32.89,
+        "price": 33.57,
         "regular_price": null,
         "error": null
       },
       "TB-500 | Vial | 10mg": {
         "url": "https://alpha-peptides.com/product/tb-500/",
-        "price": 32.89,
+        "price": 33.57,
         "regular_price": null,
         "error": null
       },
@@ -897,7 +897,7 @@
       },
       "Cagrilintide | Vial | 5mg/10mg": {
         "url": "https://alpha-peptides.com/product/cagrilintide/",
-        "price": 95.99,
+        "price": 58.59,
         "regular_price": null,
         "error": null
       }
@@ -1496,42 +1496,37 @@
       "LL-37 | Vial | 5mg": {
         "url": "https://offlinepeptides.com/product/ll-37/",
         "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "error": "429 Client Error: Too Many Requests for url: https://offlinepeptides.com/product/ll-37/"
       },
       "NAD+ | Vial | 500mg": {
         "url": "https://offlinepeptides.com/product/nad/",
-        "price": 59.0,
-        "regular_price": null,
-        "error": null
+        "price": null,
+        "error": "429 Client Error: Too Many Requests for url: https://offlinepeptides.com/product/nad/"
       },
       "Selank | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/selank/",
-        "price": 29.0,
-        "regular_price": null,
-        "error": null
+        "price": null,
+        "error": "429 Client Error: Too Many Requests for url: https://offlinepeptides.com/product/selank/"
       },
       "Semax | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/semax/",
-        "price": 29.0,
-        "regular_price": null,
-        "error": null
+        "price": null,
+        "error": "429 Client Error: Too Many Requests for url: https://offlinepeptides.com/product/semax/"
       },
       "SNAP-8 | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/snap-8/",
         "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
+        "error": "429 Client Error: Too Many Requests for url: https://offlinepeptides.com/product/snap-8/"
       },
       "Thymosin Alpha-1 | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/thymosin-alpha-1/",
-        "price": 49.0,
-        "regular_price": null,
-        "error": null
+        "price": null,
+        "error": "429 Client Error: Too Many Requests for url: https://offlinepeptides.com/product/thymosin-alpha-1/"
       },
       "VIP (Vasoactive Intestinal Peptide) | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/vip/",
-        "price": 49.0,
-        "regular_price": null,
-        "error": null
+        "price": null,
+        "error": "429 Client Error: Too Many Requests for url: https://offlinepeptides.com/product/vip/"
       }
     },
     "Orbitrex Peptide": {
@@ -1725,9 +1720,8 @@
       },
       "CJC-1295 | Vial | 10mg": {
         "url": "https://synthrolab.com/product/cjc-1295-no-dac-10mg/",
-        "price": 65.0,
-        "regular_price": null,
-        "error": null
+        "price": null,
+        "error": "429 Client Error: Too Many Requests for url: https://synthrolab.com/product/cjc-1295-no-dac-10mg/"
       }
     },
     "Lumera Labs": {
