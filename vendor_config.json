@@ -130,14 +130,19 @@
     "promo_code": "DISCOUNTS10",
     "code_disclosure": "I earn a commission when you use my code. For laboratory research use only. Not for human consumption.",
     "payment_methods": [
-      "Major digital payment platforms / standard online processors (availability at checkout)",
-      "PayPal (front-end fingerprint)",
-      "Square (front-end fingerprint)",
-      "Stripe (front-end fingerprint)"
+      "Visa",
+      "Mastercard",
+      "American Express",
+      "Discover",
+      "Apple Pay",
+      "Google Pay",
+      "Zelle",
+      "Cash App",
+      "ACH / eCheck"
     ],
     "payment_note": "Charges appear on statements as OFFLINEPEPTIDES.COM.",
-    "shipping_info": "US only; typically 1\u20132 business days processing with tracking. Free Priority Shipping on orders over $250. Delivery estimates not guaranteed.",
-    "shipping_payment_researched": "2026-09-15",
+    "shipping_info": "United States only. Orders placed by 1:30 PM Central, Monday through Saturday, ship the same day; later orders ship the next shipping day. Standard (3-5 business days) is $9.99, free on orders of $149 or more. Priority (2-3 business days) is $19.99, free on orders of $249 or more. Express is $54.99; the shipping policy describes that method as next-business-day when ordered by 1:30 PM Central. Free-shipping minimums use the item total after discounts, before shipping and tax.",
+    "shipping_payment_researched": "2026-12-09",
     "affiliate_path_suffix": null,
     "code_discount_pct": 10
   },
