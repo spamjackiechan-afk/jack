@@ -1388,11 +1388,6 @@
       }
     },
     "Offline Peptides": {
-      "5-Amino-1MQ | Vial | 10mg": {
-        "url": "https://offlinepeptides.com/product/5-amino-1mq/",
-        "price": null,
-        "error": "no confident price match \u2014 page structure may have changed"
-      },
       "5-Amino-1MQ | Vial | 50mg": {
         "url": "https://offlinepeptides.com/product/5-amino-1mq/",
         "price": null,
@@ -1429,7 +1424,7 @@
       },
       "GHK-Cu (Copper Peptide) | Vial | 100mg": {
         "url": "https://offlinepeptides.com/product/ghk-cu/",
-        "price": 29.0,
+        "price": 49.0,
         "regular_price": null,
         "error": null
       },
@@ -1441,7 +1436,7 @@
       },
       "MOTS-C | Vial | 40mg": {
         "url": "https://offlinepeptides.com/product/mots-c/",
-        "price": 39.0,
+        "price": 89.0,
         "regular_price": null,
         "error": null
       },
@@ -1453,7 +1448,7 @@
       },
       "TB-500 | Vial | 10mg": {
         "url": "https://offlinepeptides.com/product/tb-500/",
-        "price": 29.0,
+        "price": 39.0,
         "regular_price": null,
         "error": null
       },
