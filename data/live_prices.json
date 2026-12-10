@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T22:25:40Z",
+  "checked_at": "2026-12-10T01:10:06Z",
   "results": {
     "Royal Peptides": {
       "5-Amino-1MQ Capsules | Vial | 50mg": {
@@ -861,7 +861,7 @@
       },
       "GLOW Blend (GHK-Cu/BPC-157/TB-500) | Vial | 70mg": {
         "url": "https://alpha-peptides.com/product/glow/",
-        "price": 53.37,
+        "price": 46.29,
         "regular_price": null,
         "error": null
       },
@@ -873,7 +873,7 @@
       },
       "KLOW (BPC-157/TB-500/GHK-Cu/KPV) | Vial | 80mg (10/10/50/10mg)": {
         "url": "https://alpha-peptides.com/product/klow/",
-        "price": 74.33,
+        "price": 46.29,
         "regular_price": null,
         "error": null
       },
@@ -2001,7 +2001,7 @@
       },
       "KLOW (BPC-157/TB-500/GHK-Cu/KPV) | Vial | 80mg": {
         "url": "https://endurapeptides.com/product/klow/?attribute_pa_size=50-10-10-10-mg&attribute_pa_quantity=1-pack",
-        "price": 61.0,
+        "price": 75.0,
         "regular_price": null,
         "error": null
       },
@@ -2335,7 +2335,7 @@
       },
       "Retatrutide | Vial | 5mg": {
         "url": "https://peptide.express/catalog/retatrutide",
-        "price": 65.0,
+        "price": 50.0,
         "regular_price": null,
         "error": null
       },
@@ -3777,7 +3777,7 @@
     "Zeptix Labs": {
       "Retatrutide | Vial | 10mg": {
         "url": "https://zeptixlabs.com/product/glp-3-r/?variant=1",
-        "price": 62.99,
+        "price": 74.99,
         "regular_price": null,
         "error": null
       },
@@ -3793,13 +3793,13 @@
       },
       "BPC-157 | Vial | 10mg": {
         "url": "https://zeptixlabs.com/product/bpc-157/?variant=10",
-        "price": 41.99,
+        "price": 44.99,
         "regular_price": null,
         "error": null
       },
       "Tirzepatide | Vial | 10mg": {
         "url": "https://zeptixlabs.com/product/glp-2-t/?variant=8",
-        "price": 55.99,
+        "price": 59.99,
         "regular_price": null,
         "error": null
       },
@@ -3810,7 +3810,7 @@
       },
       "GHK-Cu (Copper Peptide) | Vial | 50mg": {
         "url": "https://zeptixlabs.com/product/ghk-cu/?variant=6",
-        "price": 27.99,
+        "price": 29.99,
         "regular_price": null,
         "error": null
       },
@@ -3821,19 +3821,19 @@
       },
       "Tesamorelin | Vial | 10mg": {
         "url": "https://zeptixlabs.com/product/tesamorelin/?variant=5",
-        "price": 69.99,
+        "price": 74.99,
         "regular_price": null,
         "error": null
       },
       "KLOW (BPC-157/TB-500/GHK-Cu/KPV) | Vial | 80mg": {
         "url": "https://zeptixlabs.com/product/klow/?variant=4",
-        "price": 97.99,
+        "price": 104.99,
         "regular_price": null,
         "error": null
       },
       "MOTS-C | Vial | 10mg": {
         "url": "https://zeptixlabs.com/product/mots-c/?variant=15",
-        "price": 41.99,
+        "price": 44.99,
         "regular_price": null,
         "error": null
       }
@@ -6935,7 +6935,7 @@
       },
       "CJC-1295 | Vial | 10mg": {
         "url": "https://aminovault.com/product/cjc-1295-no-dac/",
-        "price": 83.0,
+        "price": 66.4,
         "regular_price": null,
         "error": null
       },
@@ -6971,7 +6971,7 @@
       },
       "KPV | Vial | 10mg": {
         "url": "https://aminovault.com/product/kpv10/",
-        "price": 78.0,
+        "price": 62.4,
         "regular_price": null,
         "error": null
       },
