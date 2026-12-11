@@ -155,5 +155,17 @@
       "verified": "2026-11-24"
     }
   ],
+  "Backroad Aminos": [
+    {
+      "code": null,
+      "combines_with_our_code": true,
+      "end": null,
+      "exclusions": "Discounts are applied sequentially, not added together. Bulk discounts apply to eligible research products and kits. No end date stated.",
+      "gives": "Season of Savings (from Dec 7): 35% off sitewide, applied automatically (up from the everyday 25%). Our affiliate code still takes an extra 10% on top and stacks with the everyday bulk discounts (3-pack extra 5%, 5-pack extra 10%, 10-pack extra 20%) and Build-A-Kit. Stated totals off original retail with the code: single vial 41.5%, 3-pack 44.43%, 5-pack 47.35%, 10-pack 53.2%.",
+      "source": "https://backroadaminos.com (affiliate announcement email 2026-12-07 02:49Z and Season of Savings launch email 2026-12-07 13:18Z, both to the Discount Peptides inbox)",
+      "start": "2026-12-07T05:00:00Z",
+      "verified": "2026-12-07"
+    }
+  ],
   "_readme": "Vendor-run sale promos shown on suppliers.html as a 'Vendor sale' row, separate from our affiliate code (vendor_config.json promo_code stays OUR code). Format: {\"<vendor>\": [{\"code\": \"WEBACK30\", \"gives\": \"30% off\", \"start\": null, \"end\": null, \"exclusions\": null, \"combines_with_our_code\": null, \"source\": \"midwestpeptide.com homepage banner\", \"verified\": \"2026-09-30\"}]}. Fill fields ONLY from the vendor's own site, terms, or email; leave a field null when unconfirmed. A sale with a past 'end' (UTC, YYYY-MM-DDTHH:MM:SSZ) is hidden automatically at render time, like price_overrides expiry. Embedded into suppliers.html as const VENDOR_SALES by scripts/sync_vendor_config.py. Jackson approves every entry before it is added."
 }
