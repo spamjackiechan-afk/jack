@@ -69,22 +69,12 @@
     {
       "code": null,
       "combines_with_our_code": true,
-      "end": "2026-12-01T07:59:00Z",
-      "exclusions": "Bac Water is excluded from BOGO. Gifts and the in-price extra 10% end Nov 30 at 11:59 PM PST.",
-      "gives": "Cyber Monday, last day: free gifts that stack (Tier 1 at $150+, Tier 1 + Tier 2 at $300+, all three tiers at $500+; gifts must be selected in the cart) and an extra 10% off sitewide already in prices. Our code DISCOUNTS still takes an extra 10% (max 50% total discount). Extra 5% off with Zelle, Venmo or Cash App. Ends Mon Nov 30 at 11:59 PM PST.",
-      "source": "partnership@volterasciences.com email, subject \"Re: Black Friday is live: our biggest sale ever\", 2026-11-30 14:08Z (gmail id 1a22cc9523d47d4e): today is the last day for free gifts and the extra 10% off, which end tonight at 11:59 PM PST; BOGO sitewide (for every 2 items, 1 is free) will stay in place after today; nothing is added automatically, items must be added in pairs of 2 and the lower-priced item in each pair is free; free gifts must be selected in the cart; the partner code still works on top (max 50% total discount). Bac Water exclusion from the 2026-11-27 14:34Z email in the same thread (gmail id 1a21d7fd14738a39).",
-      "start": "2026-11-13T15:48:00Z",
-      "verified": "2026-11-30"
-    },
-    {
-      "code": null,
-      "combines_with_our_code": true,
       "end": null,
-      "exclusions": "Bac Water is excluded.",
-      "gives": "Buy 1 Get 1 Free sitewide: for every 2 items, 1 is free. Nothing is added automatically: add items in pairs of 2 (mix and match) and the lower-priced item in each pair is free. Our code DISCOUNTS still works on top (max 50% total discount).",
-      "source": "partnership@volterasciences.com email, subject \"Re: Black Friday is live: our biggest sale ever\", 2026-11-30 14:08Z (gmail id 1a22cc9523d47d4e): today is the last day for free gifts and the extra 10% off, which end tonight at 11:59 PM PST; BOGO sitewide (for every 2 items, 1 is free) will stay in place after today; nothing is added automatically, items must be added in pairs of 2 and the lower-priced item in each pair is free; free gifts must be selected in the cart; the partner code still works on top (max 50% total discount). Bac Water exclusion from the 2026-11-27 14:34Z email in the same thread (gmail id 1a21d7fd14738a39).",
-      "start": "2026-11-13T15:48:00Z",
-      "verified": "2026-11-30"
+      "exclusions": "Supplies are excluded from the sitewide Buy 1, Get 1 Free.",
+      "gives": "Buy 1, Get 1 Free sitewide on all products except supplies. Applied automatically, no code needed, no limit. Build Your Own Kit: still Buy 1, Get 1 Free on every item, plus 10% off a 5-item kit or 15% off a 10-item kit, and a free 10ml bac water with every kit. The partner code stacks on top.",
+      "source": "Voltera partner email, 2026-12-11",
+      "start": "2026-12-11T00:00:00Z",
+      "verified": "2026-12-11"
     }
   ],
   "Helion Research": [
