@@ -103,6 +103,15 @@ VENDORS = {
         "robots_allows": True,   # confirmed: User-agent * Disallow only wc-logs/uploads, add-to-cart
                                   # querystrings, /wp-admin/ (Allow admin-ajax); Yoast empty Disallow.
                                   # /product/, /shop/, /coa/ not disallowed. Affiliate partner.
+                                  # skip_items: these sizes share a product URL with another size, and the
+                                  # page's first JSON-LD offer is the other size. A fetch would store that
+                                  # other price. The catalog price for the skipped size is left as committed.
+        "skip_items": (
+            "BPC-157 | Vial | 10mg",                 # first offer is 5mg at $31; 10mg regular is $39
+            "GHK-Cu (Copper Peptide) | Vial | 100mg", # first offer is 50mg at $29; 100mg regular is $49
+            "MOTS-C | Vial | 40mg",                  # first offer is 10mg at $39; 40mg regular is $89
+            "TB-500 | Vial | 10mg",                  # first offer is 5mg at $29; 10mg regular is $39
+        ),
     },
     "Orbitrex Peptide": {
         "robots_checked_by": "Grok for Jackson, 2026-10-23 (relist)",
@@ -1004,7 +1013,11 @@ def main():
         headers, proxies = vendor_request_options(cfg)
         via = " via fixed-IP proxy" if proxies else ""
         print(f"Checking {len(vendor_items)} {vendor} products{via}...")
+        skip_items = set(cfg.get("skip_items") or ())
         for item_key, url in vendor_items.items():
+            if item_key in skip_items:
+                print(f"Skipping {vendor} — {item_key}: shared product URL; a fetch would store another size's price.")
+                continue
             result = check_product(url, headers=headers, proxies=proxies,
                                    prefer_visible_price=cfg.get("prefer_visible_price", False))
             results.setdefault(vendor, {})[item_key] = result
@@ -1023,7 +1036,11 @@ def main():
             for vendor, cfg in browser_vendors.items():
                 vendor_items = catalog.get(vendor, {})
                 print(f"Checking {len(vendor_items)} {vendor} products (browser mode)...")
+                skip_items = set(cfg.get("skip_items") or ())
                 for item_key, url in vendor_items.items():
+                    if item_key in skip_items:
+                        print(f"Skipping {vendor} — {item_key}: shared product URL; a fetch would store another size's price.")
+                        continue
                     result = check_product_with_browser(
                         url, browser,
                         wait_until=cfg.get("browser_wait_until", "networkidle"),
