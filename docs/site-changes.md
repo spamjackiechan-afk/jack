@@ -19,7 +19,7 @@ Actions as a bypass actor) or change the price bot to push a branch, run
 The check serves the repo statically and renders it in headless Chromium. It fails if:
 
 - any uncaught JavaScript error happens on `index.html` or `suppliers.html`;
-- the homepage shows fewer than 50 product cards or fewer than 8 vendor names;
+- the homepage catalog lists fewer than 50 compounds (the first page shows 12 cards) or fewer than 8 vendor names. The unpaginated fallback list still has to draw at least 50 cards;
 - the in-page render safety net had to kick in (`[site-guard]` console errors);
 - `calculator.html` exists again, or any public page has calculator markup or a
   `/calculator` link. The reconstitution calculator was removed on purpose in
