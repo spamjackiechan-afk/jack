@@ -165,7 +165,16 @@
     "shipping_info": "US only (incl. Puerto Rico, Guam, U.S. Virgin Islands); tracked courier, typically 2\u20135 business days. Card orders: flat $15 shipping, free from $500. Orders by 2 PM ET on business days ship same day.",
     "shipping_payment_researched": "2026-10-11",
     "affiliate_path_suffix": null,
-    "code_discount_pct": 20
+    "code_discount_pct": 20,
+    "code_discount_windows": [
+      {
+        "pct": 40,
+        "start": "2026-12-14T05:14:00Z",
+        "end": "2027-01-02T07:59:00Z",
+        "verified": "2026-12-14",
+        "source": "support@afabiosciences.com email, 2026-12-14T05:14:36Z (gmail id 1a272f966faac233): code DISCOUNT is 40% off through 1 January, then 20% again. Research material, not for human or veterinary use."
+      }
+    ]
   },
   "Synthrolab": {
     "status": "approved",
