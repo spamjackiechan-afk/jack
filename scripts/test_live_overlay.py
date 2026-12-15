@@ -144,9 +144,12 @@ class OverlayTests(unittest.TestCase):
     @unittest.skipUnless(shutil.which("node"), "node not installed")
     def test_with_code_price_skips_nocode_sku(self):
         html = (ROOT / "index.html").read_text()
-        m = re.search(r"^function withCodePrice\(vendor, price, item, link\)\{.*?^\}", html, re.S | re.M)
-        self.assertIsNotNone(m, "withCodePrice not found in index.html")
-        js = m.group(0) + """
+        parts = []
+        for name in ("codeDiscountPct", "withCodePrice"):
+            m = re.search(rf"^function {name}\(.*?\{{.*?^}}", html, re.S | re.M)
+            self.assertIsNotNone(m, f"{name} not found in index.html")
+            parts.append(m.group(0))
+        js = "\n".join(parts) + """
 const VENDOR_CONFIG = { 'JD BioWorks': { promo_code: 'DISCOUNT', code_discount_pct: 5 } };
 const link = { promoCode: 'DISCOUNT' };
 const nad = { noCode: { 'JD BioWorks': true } };
@@ -160,6 +163,28 @@ process.stdout.write(JSON.stringify({
         got = json.loads(out)
         self.assertIsNone(got["nad"])
         self.assertEqual(got["bpc"], 61.7)
+
+    @unittest.skipUnless(shutil.which("node"), "node not installed")
+    def test_code_discount_window_overrides_standing_pct(self):
+        html = (ROOT / "index.html").read_text()
+        m = re.search(r"^function codeDiscountPct\(cfg, nowMs\)\{.*?^\}", html, re.S | re.M)
+        self.assertIsNotNone(m, "codeDiscountPct not found in index.html")
+        js = m.group(0) + """
+const cfg = { code_discount_pct: 20, code_discount_windows: [
+  { pct: 40, start: '2026-12-14T05:14:00Z', end: '2027-01-02T07:59:00Z' }
+]};
+const at = (iso) => codeDiscountPct(cfg, Date.parse(iso));
+process.stdout.write(JSON.stringify({
+  before: at('2026-12-14T05:13:59Z'),
+  start: at('2026-12-14T05:14:00Z'),
+  during: at('2026-12-15T00:00:00Z'),
+  end: at('2027-01-02T07:59:00Z'),
+  after: at('2027-01-02T07:59:01Z')
+}));
+"""
+        out = subprocess.run(["node"], input=js, capture_output=True, text=True, check=True).stdout
+        got = json.loads(out)
+        self.assertEqual(got, {"before": 20, "start": 40, "during": 40, "end": 40, "after": 20})
 
 
 if __name__ == "__main__":

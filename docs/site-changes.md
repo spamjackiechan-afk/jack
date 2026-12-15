@@ -241,7 +241,12 @@ ONLY when the vendor's `vendor_config.json` entry has a real `promo_code`
 (shown on site, `tracking_type: link_plus_code`) AND a verified numeric
 `code_discount_pct` (e.g. `10` for 10% off). Never guess the percent from
 the code's name; add it only from the vendor's own confirmation/checkout.
-Otherwise the row shows the normal price.
+Otherwise the row shows the normal price. Optional `code_discount_windows`
+is a list of `{pct, start, end, verified, source}`. While now is inside a
+window (`start` through `end`, end included), that window's `pct` is used
+instead. Outside every window the standing `code_discount_pct` is used.
+This is not a vendor-sale row: `data/vendor_sales.json` does not change the
+with-code price.
 
 - No with-code price for link-only vendors, non-USD vendors (`currency`
   other than USD), a SKU marked `noCode` for that vendor (a final price that
