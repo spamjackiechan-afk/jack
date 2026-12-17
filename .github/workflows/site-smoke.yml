@@ -41,6 +41,9 @@ jobs:
       - name: Members-only sales Functions (signed cookie, magic link, gating)
         run: node scripts/test_membership.mjs
 
+      - name: Compound pages arrive with their own title and canonical link
+        run: node scripts/test_compound_head.mjs
+
       - name: Render homepage, calculator, suppliers (must pass)
         run: python scripts/smoke_test.py
 

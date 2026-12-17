@@ -165,7 +165,16 @@
     "shipping_info": "US only (incl. Puerto Rico, Guam, U.S. Virgin Islands); tracked courier, typically 2\u20135 business days. Card orders: flat $15 shipping, free from $500. Orders by 2 PM ET on business days ship same day.",
     "shipping_payment_researched": "2026-10-11",
     "affiliate_path_suffix": null,
-    "code_discount_pct": 20
+    "code_discount_pct": 20,
+    "code_discount_windows": [
+      {
+        "pct": 40,
+        "start": "2026-12-14T05:14:00Z",
+        "end": "2027-01-02T07:59:00Z",
+        "verified": "2026-12-14",
+        "source": "support@afabiosciences.com email, 2026-12-14T05:14:36Z (gmail id 1a272f966faac233): code DISCOUNT is 40% off through 1 January, then 20% again. Research material, not for human or veterinary use."
+      }
+    ]
   },
   "Synthrolab": {
     "status": "approved",
@@ -1082,5 +1091,43 @@
     "shipping_payment_researched": "2026-12-01",
     "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
     "code_discount_pct": 20
+  },
+  "Inspira Peptides": {
+    "status": "not_applied",
+    "site_url": "https://v0-inspira-peptides.vercel.app",
+    "tracking_type": null,
+    "affiliate_link_base": null,
+    "promo_code": null,
+    "payment_methods": null,
+    "shipping_info": "Free shipping on orders over $150; cold-chain shipping available on vials and nasal sprays. USA made, third-party tested.",
+    "shipping_payment_researched": "2026-12-04",
+    "extra_links": [
+      {
+        "label": "COA & Testing",
+        "url": "https://v0-inspira-peptides.vercel.app/coa"
+      },
+      {
+        "label": "Full Catalog",
+        "url": "https://v0-inspira-peptides.vercel.app/catalog"
+      }
+    ]
+  },
+  "BioFusion Aminos": {
+    "status": "approved",
+    "site_url": "https://biofusionaminos.com",
+    "tracking_type": "link_plus_code",
+    "affiliate_link_base": "https://biofusionaminos.com/?ref=DISCOUNT102",
+    "affiliate_path_suffix": null,
+    "promo_code": "DISCOUNT102",
+    "payment_methods": [
+      "Zelle",
+      "Cash App",
+      "Apple Pay"
+    ],
+    "payment_note": "Prices in USD, list price before shipping and tax, default size per product on 2026-12-12. Our code DISCOUNT102 gives 10% off. Payment methods are those the site lists at checkout.",
+    "shipping_info": "United States only. Premium Insured Shipping $20 (free on orders over $250); Express 2-Day Air $30. Orders are usually dispatched within 24 to 48 hours of payment, with tracking.",
+    "shipping_payment_researched": "2026-12-12",
+    "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
+    "code_discount_pct": 10
   }
 }

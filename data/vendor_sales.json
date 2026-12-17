@@ -59,12 +59,36 @@
     {
       "code": null,
       "combines_with_our_code": true,
-      "end": null,
-      "exclusions": "Bac Water is excluded from the BOGO.",
-      "gives": "Buy 1 Get 1 Free sitewide: for every 2 items, 1 is free (no limit, whole catalog). Nothing is added automatically: add items in pairs of 2 (mix and match) and the lower-priced item in each pair is free. Our code DISCOUNTS still works on top (max 50% total discount). Orders $150+: free ground shipping and a free 3ml bac water. Orders $250+: free priority shipping and a 10ml bac water upgrade.",
-      "source": "https://volterasciences.com (partner team email 2026-12-03, \"Payout update + December promotions\": BOGO Mix & Match continuing with no plans to change; every 2 items 1 free; Bac Water the only exclusion; partner codes further increase the incentive; $150+ and $250+ shipping/bac water perks). Earlier: partner email 2026-11-30 14:08Z (gmail id 1a22cc9523d47d4e).",
+      "end": "2026-12-26T05:59:00Z",
+      "exclusions": "Bac Water is excluded.",
+      "gives": "Buy 1 Get 1 Free sitewide: for every 2 items, 1 is free. Nothing is added automatically: add items in pairs of 2 (mix and match) and the lower-priced item in each pair is free. Our code DISCOUNTS still works on top (max 50% total discount). Countdown to Christmas (Dec 17-25): a new mystery Daily Drop is revealed each midnight CT for 24 hours at an exclusive fixed price with no code; Daily Drop items are excluded from BOGO, coupon codes and bundle tiers, and our code still works on all other eligible items in the same order. BOGO ends Dec 25, 11:59 PM CT.",
+      "source": "partnership@volterasciences.com email, subject \"Re: Black Friday is live: our biggest sale ever\", 2026-11-30 14:08Z (gmail id 1a22cc9523d47d4e): today is the last day for free gifts and the extra 10% off, which end tonight at 11:59 PM PST; BOGO sitewide (for every 2 items, 1 is free) will stay in place after today; nothing is added automatically, items must be added in pairs of 2 and the lower-priced item in each pair is free; free gifts must be selected in the cart; the partner code still works on top (max 50% total discount). Bac Water exclusion from the 2026-11-27 14:34Z email in the same thread (gmail id 1a21d7fd14738a39).; partnership@volterasciences.com email 2026-12-17 12:55Z \"Countdown to Christmas: December 17-25\" (BOGO ends Christmas Day 11:59 PM CT; daily drops excluded from codes; affiliate codes still work on other eligible products)",
       "start": "2026-11-13T15:48:00Z",
-      "verified": "2026-12-03"
+      "verified": "2026-12-17"
+    }
+  ],
+  "Helion Research": [
+    {
+      "code": null,
+      "combines_with_our_code": false,
+      "end": null,
+      "exclusions": "non-peptide items. Peptides only; the lower-priced vial of each pair is free; can't be combined with any other sale or code. DISCOUNTPEPTIDES is 20% off an order with one vial; on 2 or more vials the store applies whichever saves more.",
+      "gives": "Buy 1, get 1 free on every peptide, no code",
+      "source": "Helion Research <support@helionresearchusa.com> email to discountspeptides@gmail.com, subject \"Helion is buy 1, get 1 free, no code\", 2026-12-15 22:31Z (gmail id 1a27bd50588f113e): since Dec 7 every peptide is buy 1, get 1 free, every order, no code; the lower-priced vial of each pair is free at checkout; buy 1, get 1 free can't be combined with any other sale or code; DISCOUNTPEPTIDES is 20% off an order with one vial, and on 2 or more vials the store applies whichever saves more; no end date stated; the order still counts as ours.",
+      "start": "2026-12-07T00:00:00Z",
+      "verified": "2026-12-15"
+    }
+  ],
+  "Orbitrex Peptide": [
+    {
+      "code": null,
+      "combines_with_our_code": true,
+      "end": null,
+      "exclusions": "Not a blanket 30% off all products. GLPs are not listed on our site.",
+      "gives": "Up to 30% off sitewide, stacks with code DISCOUNTS",
+      "source": "accounts@orbitrexpeptide.is affiliate community announcement email, 2026-12-15 19:13Z (gmail id 1a27b1fff9eddd38): Up to 30% OFF sitewide, stackable with affiliate and first responder codes; not a blanket 30% off all products; no set end date (another email will follow once an end date is confirmed).",
+      "start": "2026-12-15T19:13:00Z",
+      "verified": "2026-12-15"
     }
   ],
   "Axovera Labs": [

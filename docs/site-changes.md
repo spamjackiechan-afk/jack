@@ -19,7 +19,7 @@ Actions as a bypass actor) or change the price bot to push a branch, run
 The check serves the repo statically and renders it in headless Chromium. It fails if:
 
 - any uncaught JavaScript error happens on `index.html` or `suppliers.html`;
-- the homepage shows fewer than 50 product cards or fewer than 8 vendor names;
+- the homepage catalog lists fewer than 50 compounds (the first page shows 12 cards) or fewer than 8 vendor names. The unpaginated fallback list still has to draw at least 50 cards;
 - the in-page render safety net had to kick in (`[site-guard]` console errors);
 - `calculator.html` exists again, or any public page has calculator markup or a
   `/calculator` link. The reconstitution calculator was removed on purpose in
@@ -241,7 +241,12 @@ ONLY when the vendor's `vendor_config.json` entry has a real `promo_code`
 (shown on site, `tracking_type: link_plus_code`) AND a verified numeric
 `code_discount_pct` (e.g. `10` for 10% off). Never guess the percent from
 the code's name; add it only from the vendor's own confirmation/checkout.
-Otherwise the row shows the normal price.
+Otherwise the row shows the normal price. Optional `code_discount_windows`
+is a list of `{pct, start, end, verified, source}`. While now is inside a
+window (`start` through `end`, end included), that window's `pct` is used
+instead. Outside every window the standing `code_discount_pct` is used.
+This is not a vendor-sale row: `data/vendor_sales.json` does not change the
+with-code price.
 
 - No with-code price for link-only vendors, non-USD vendors (`currency`
   other than USD), a SKU marked `noCode` for that vendor (a final price that

@@ -37,13 +37,15 @@
       "amount_mg": 30,
       "prices": {
         "UltraLife": 149,
-        "BioIntegrity Research": 159.0
+        "BioIntegrity Research": 159.0,
+        "Inspira Peptides": 159
       },
       "lowest": 149,
       "notes": null,
       "vendor_product_urls": {
         "UltraLife": "https://ultralifepeptides.com/shop/nasal-bpc-157-30mg/",
-        "BioIntegrity Research": "https://biointegrityresearch.com/compounds/bpc-157"
+        "BioIntegrity Research": "https://biointegrityresearch.com/compounds/bpc-157",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/bpc-157-nasal-spray"
       },
       "category": "Thymosin, BPC-157 & Peptide Fragments"
     },
@@ -103,13 +105,15 @@
       "amount_mg": 100,
       "prices": {
         "UltraLife": 160,
-        "BioIntegrity Research": 169.0
+        "BioIntegrity Research": 169.0,
+        "Inspira Peptides": 169
       },
       "lowest": 160,
       "notes": null,
       "vendor_product_urls": {
         "UltraLife": "https://ultralifepeptides.com/shop/nasal-epitalon-100mg/",
-        "BioIntegrity Research": "https://biointegrityresearch.com/compounds/epitalon"
+        "BioIntegrity Research": "https://biointegrityresearch.com/compounds/epitalon",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/epitalon-nasal-spray"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -415,7 +419,8 @@
         "Optimum ReGen Peptides": 48.3,
         "Voltera Sciences": 74.19,
         "Dynamite Research Peptides": 115.99,
-        "TrustedPeps": 40
+        "TrustedPeps": 40,
+        "Inspira Peptides": 54
       },
       "lowest": 35.0,
       "notes": null,
@@ -438,7 +443,8 @@
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/5-amino-1mq",
         "Voltera Sciences": "https://volterasciences.com/product/5-amino-1mq-10mg/",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/5-amino-1mq",
-        "TrustedPeps": "https://trustedpeps.us/product/5-amino-1mq-50mg/"
+        "TrustedPeps": "https://trustedpeps.us/product/5-amino-1mq-50mg/",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/5-amino-1mq-vial"
       },
       "category": "Incretin & Metabolic-Pathway Compounds"
     },
@@ -455,7 +461,8 @@
         "Peptide Titans": 64.99,
         "BioLabs Peptides": 79.57,
         "Olympus Peptide Labs": 218.21,
-        "Voltera Sciences": 48.99
+        "Voltera Sciences": 48.99,
+        "Inspira Peptides": 185
       },
       "lowest": 45.75,
       "notes": null,
@@ -467,7 +474,8 @@
         "Peptide Titans": "https://peptidetitans.com/product/aod9604/?attribute_mg=10+mg",
         "BioLabs Peptides": "https://biolabspeptides.com/product/aod-9604/?attribute_size=10mg",
         "Olympus Peptide Labs": "https://olympuspeptidelabs.com/product/8b644e3f",
-        "Voltera Sciences": "https://volterasciences.com/product/aod-9604/"
+        "Voltera Sciences": "https://volterasciences.com/product/aod-9604/",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/aod-9604"
       },
       "category": "Incretin & Metabolic-Pathway Compounds"
     },
@@ -489,7 +497,8 @@
         "AminoVault": 63.75,
         "Ascension Peptides": 60,
         "Optimum ReGen Peptides": 41.4,
-        "Dynamite Research Peptides": 53.99
+        "Dynamite Research Peptides": 53.99,
+        "Inspira Peptides": 215
       },
       "lowest": 35,
       "notes": null,
@@ -506,7 +515,8 @@
         "AminoVault": "https://aminovault.com/product/ara-290/",
         "Ascension Peptides": "https://ascensionpeptides.com/product/ara-290-10mg/",
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/ara-290",
-        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/ara-290"
+        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/ara-290",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/ara-290"
       },
       "category": "Thymosin, BPC-157 & Peptide Fragments"
     },
@@ -560,7 +570,8 @@
         "Dynamite Research Peptides": 54.49,
         "TrustedPeps": 30,
         "Molequa": 44.9,
-        "V8 Peptides": 69.0
+        "V8 Peptides": 69.0,
+        "Inspira Peptides": 89
       },
       "lowest": 25.99,
       "notes": null,
@@ -607,7 +618,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/bpc-157",
         "TrustedPeps": "https://trustedpeps.us/product/bpc-157-10mg/",
         "Molequa": "https://molequa.com/en/peptidy/bpc-157/",
-        "V8 Peptides": "https://v8peptides.com/products/bpc-157-research-peptide"
+        "V8 Peptides": "https://v8peptides.com/products/bpc-157-research-peptide",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/bpc-157-vial"
       },
       "category": "Thymosin, BPC-157 & Peptide Fragments"
     },
@@ -620,14 +632,16 @@
         "UltraLife": 155,
         "Core Peptides": 80,
         "BioIntegrity Research": 139.0,
-        "US Peptide Labs": 112.0
+        "US Peptide Labs": 112.0,
+        "Inspira Peptides": 139
       },
       "lowest": 80,
       "notes": "Core Peptides sells 5mg/5mg at this price, not 7.5mg/10mg — not a direct comparison.",
       "vendor_product_urls": {
         "UltraLife": "https://ultralifepeptides.com/shop/vial-cjc-1295-ipamorelin-7-5mg-10mg/",
         "BioIntegrity Research": "https://biointegrityresearch.com/compounds/cjc-1295-ipamorelin",
-        "US Peptide Labs": "https://uspeptidelabs.co/products/cjc-1295-ipamorelin"
+        "US Peptide Labs": "https://uspeptidelabs.co/products/cjc-1295-ipamorelin",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/cjc-1295-ipamorelin-vial"
       },
       "category": "GH Secretagogues & IGF-Axis Peptides"
     },
@@ -702,14 +716,16 @@
       "prices": {
         "UltraLife": 155,
         "BioIntegrity Research": 159.0,
-        "US Peptide Labs": 180.0
+        "US Peptide Labs": 180.0,
+        "Inspira Peptides": 159
       },
       "lowest": 155,
       "notes": null,
       "vendor_product_urls": {
         "UltraLife": "https://ultralifepeptides.com/shop/vial-epitalon-100mg/",
         "BioIntegrity Research": "https://biointegrityresearch.com/compounds/epitalon",
-        "US Peptide Labs": "https://uspeptidelabs.co/products/epitalon"
+        "US Peptide Labs": "https://uspeptidelabs.co/products/epitalon",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/epitalon-vial"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -793,7 +809,9 @@
         "Dynamite Research Peptides": 29.99,
         "V8 Peptides": 40.0,
         "Lyra Vital": 39.0,
-        "Pristine Peptide": 50.0
+        "Pristine Peptide": 50.0,
+        "Inspira Peptides": 94,
+        "BioFusion Aminos": 59.0
       },
       "lowest": 18.99,
       "notes": null,
@@ -841,7 +859,9 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/ghk-cu",
         "V8 Peptides": "https://v8peptides.com/products/ghk-cu-copper-peptide",
         "Lyra Vital": "https://lyravital.com/product/ghk-cu",
-        "Pristine Peptide": "https://pristinepeptide.com/product/ghk-cu"
+        "Pristine Peptide": "https://pristinepeptide.com/product/ghk-cu",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/ghk-cu-copper-peptide-vial",
+        "BioFusion Aminos": "https://biofusionaminos.com/ghk-cu-peptide/"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -1010,7 +1030,8 @@
         "Dynamite Research Peptides": 111.99,
         "TrustedPeps": 40,
         "V8 Peptides": 75.0,
-        "Lyra Vital": 69.0
+        "Lyra Vital": 69.0,
+        "BioFusion Aminos": 77.0
       },
       "lowest": 40,
       "notes": null,
@@ -1044,7 +1065,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/igf-1lr3",
         "TrustedPeps": "https://trustedpeps.us/product/igf-1-lr3-1mg/",
         "V8 Peptides": "https://v8peptides.com/products/igf1-lr3",
-        "Lyra Vital": "https://lyravital.com/product/igf-1-lr3"
+        "Lyra Vital": "https://lyravital.com/product/igf-1-lr3",
+        "BioFusion Aminos": "https://biofusionaminos.com/igf-1-lr3-peptide/"
       },
       "category": "GH Secretagogues & IGF-Axis Peptides"
     },
@@ -1118,7 +1140,8 @@
         "Ascension Peptides": 60,
         "Optimum ReGen Peptides": 34.5,
         "Voltera Sciences": 34.99,
-        "Dynamite Research Peptides": 60.49
+        "Dynamite Research Peptides": 60.49,
+        "BioFusion Aminos": 55.0
       },
       "lowest": 27.37,
       "notes": null,
@@ -1144,7 +1167,8 @@
         "Ascension Peptides": "https://ascensionpeptides.com/product/kisspeptin-10mg/",
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/kisspeptin",
         "Voltera Sciences": "https://volterasciences.com/product/kisspeptin-10mg/",
-        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/kisspeptin"
+        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/kisspeptin",
+        "BioFusion Aminos": "https://biofusionaminos.com/kisspeptin-10mg/"
       }
     },
     {
@@ -1197,7 +1221,8 @@
         "Dynamite Research Peptides": 44.99,
         "TrustedPeps": 30,
         "Lyra Vital": 49.0,
-        "Nura Peptide": 45.0
+        "Nura Peptide": 45.0,
+        "BioFusion Aminos": 55.0
       },
       "lowest": 25.25,
       "notes": null,
@@ -1245,7 +1270,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/kpv",
         "TrustedPeps": "https://trustedpeps.us/product/kpv-10mg-2/",
         "Lyra Vital": "https://lyravital.com/product/kpv",
-        "Nura Peptide": "https://nurapeptide.com/p/kpv"
+        "Nura Peptide": "https://nurapeptide.com/p/kpv",
+        "BioFusion Aminos": "https://biofusionaminos.com/kpv-10mg/"
       },
       "category": "Thymosin, BPC-157 & Peptide Fragments"
     },
@@ -1356,7 +1382,8 @@
         "V8 Peptides": 55.0,
         "Lyra Vital": 49.0,
         "Pristine Peptide": 50.0,
-        "Nura Peptide": 45.0
+        "Nura Peptide": 45.0,
+        "BioFusion Aminos": 79.0
       },
       "lowest": 27.55,
       "notes": null,
@@ -1409,7 +1436,8 @@
         "V8 Peptides": "https://v8peptides.com/products/mots-c",
         "Lyra Vital": "https://lyravital.com/product/mots-c",
         "Pristine Peptide": "https://pristinepeptide.com/product/mots-c",
-        "Nura Peptide": "https://nurapeptide.com/p/mots-c"
+        "Nura Peptide": "https://nurapeptide.com/p/mots-c",
+        "BioFusion Aminos": "https://biofusionaminos.com/mots-c-peptide/"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -1644,7 +1672,8 @@
         "Dynamite Research Peptides": 29.99,
         "V8 Peptides": 60.0,
         "Lyra Vital": 44.0,
-        "Nura Peptide": 40.0
+        "Nura Peptide": 40.0,
+        "BioFusion Aminos": 47.0
       },
       "lowest": 22.07,
       "notes": null,
@@ -1684,7 +1713,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/pt-141",
         "V8 Peptides": "https://v8peptides.com/products/pt-141",
         "Lyra Vital": "https://lyravital.com/product/pt-141",
-        "Nura Peptide": "https://nurapeptide.com/p/pt-141"
+        "Nura Peptide": "https://nurapeptide.com/p/pt-141",
+        "BioFusion Aminos": "https://biofusionaminos.com/pt-141-peptide/"
       },
       "category": "Melanocortin & HPG-Axis Compounds"
     },
@@ -2136,14 +2166,16 @@
       "prices": {
         "UltraLife": 150,
         "BioIntegrity Research": 219.0,
-        "Peptide Titans": 119.99
+        "Peptide Titans": 119.99,
+        "Inspira Peptides": 219
       },
       "lowest": 119.99,
       "notes": null,
       "vendor_product_urls": {
         "UltraLife": "https://ultralifepeptides.com/shop/capsules-5-amino-1mq-50mg/",
         "BioIntegrity Research": "https://biointegrityresearch.com/compounds/5-amino-1mq",
-        "Peptide Titans": "https://peptidetitans.com/product/5-amino-1mq-50-mg-capsules/"
+        "Peptide Titans": "https://peptidetitans.com/product/5-amino-1mq-50-mg-capsules/",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/5-amino-1mq-capsules"
       },
       "category": "Incretin & Metabolic-Pathway Compounds"
     },
@@ -2153,12 +2185,14 @@
       "size": "10mg",
       "amount_mg": 10,
       "prices": {
-        "UltraLife": 165
+        "UltraLife": 165,
+        "Inspira Peptides": 309
       },
       "lowest": 165,
       "notes": null,
       "vendor_product_urls": {
-        "UltraLife": "https://ultralifepeptides.com/shop/capsules-dihexa-10mg/"
+        "UltraLife": "https://ultralifepeptides.com/shop/capsules-dihexa-10mg/",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/dihexa-capsules"
       },
       "category": "Neuropeptide Analogues"
     },
@@ -2193,7 +2227,8 @@
         "Dynamite Research Peptides": 63.99,
         "V8 Peptides": 60.0,
         "Lyra Vital": 44.0,
-        "Nura Peptide": 40.0
+        "Nura Peptide": 40.0,
+        "BioFusion Aminos": 47.0
       },
       "lowest": 34.5,
       "notes": null,
@@ -2222,7 +2257,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/aod9604",
         "V8 Peptides": "https://v8peptides.com/products/aod-9604",
         "Lyra Vital": "https://lyravital.com/product/aod-9604",
-        "Nura Peptide": "https://nurapeptide.com/p/aod-9604"
+        "Nura Peptide": "https://nurapeptide.com/p/aod-9604",
+        "BioFusion Aminos": "https://biofusionaminos.com/aod-9604-peptide/"
       },
       "category": "Incretin & Metabolic-Pathway Compounds"
     },
@@ -2298,7 +2334,9 @@
         "PepMarket": 39.99,
         "Dynamite Research Peptides": 44.99,
         "Lyra Vital": 12.99,
-        "Pristine Peptide": 35.0
+        "Pristine Peptide": 35.0,
+        "Inspira Peptides": 189,
+        "BioFusion Aminos": 49.0
       },
       "lowest": 12.99,
       "notes": null,
@@ -2323,7 +2361,9 @@
         "PepMarket": "https://www.pepmarket.net/product/bpc-157",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/bpc-157",
         "Lyra Vital": "https://lyravital.com/product/bpc-157",
-        "Pristine Peptide": "https://pristinepeptide.com/product/bpc-157"
+        "Pristine Peptide": "https://pristinepeptide.com/product/bpc-157",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/bpc-157",
+        "BioFusion Aminos": "https://biofusionaminos.com/bpc-157-peptide/"
       }
     },
     {
@@ -2616,7 +2656,8 @@
         "Dynamite Research Peptides": 34.99,
         "Lyra Vital": 39.0,
         "Pristine Peptide": 50.0,
-        "Nura Peptide": 40.0
+        "Nura Peptide": 40.0,
+        "Inspira Peptides": 132
       },
       "lowest": 23.68,
       "notes": null,
@@ -2648,7 +2689,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/epitalon",
         "Lyra Vital": "https://lyravital.com/product/epitalon",
         "Pristine Peptide": "https://pristinepeptide.com/product/epithalon",
-        "Nura Peptide": "https://nurapeptide.com/p/epitalon"
+        "Nura Peptide": "https://nurapeptide.com/p/epitalon",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/epithalon"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -2888,7 +2930,8 @@
         "Unyx Peptides": 45,
         "Optimum ReGen Peptides": 31.05,
         "Lyra Vital": 39.0,
-        "Pristine Peptide": 45.0
+        "Pristine Peptide": 45.0,
+        "BioFusion Aminos": 47.0
       },
       "lowest": 31.05,
       "notes": null,
@@ -2909,7 +2952,8 @@
         "Unyx Peptides": "https://unyxpeptides.com/product/ipamorelin/",
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/ipamorelin",
         "Lyra Vital": "https://lyravital.com/product/ipamorelin",
-        "Pristine Peptide": "https://pristinepeptide.com/product/ipamorelin"
+        "Pristine Peptide": "https://pristinepeptide.com/product/ipamorelin",
+        "BioFusion Aminos": "https://biofusionaminos.com/ipamorelin-peptide/"
       }
     },
     {
@@ -3058,7 +3102,8 @@
         "Ascension Peptides": 52,
         "Voltera Sciences": 37.09,
         "Lyra Vital": 49.0,
-        "Nura Peptide": 49.0
+        "Nura Peptide": 49.0,
+        "BioFusion Aminos": 59.0
       },
       "lowest": 33.12,
       "notes": null,
@@ -3077,7 +3122,8 @@
         "Ascension Peptides": "https://ascensionpeptides.com/product/5-amino-1mq-10-mg/",
         "Voltera Sciences": "https://volterasciences.com/product/5-amino-1mq-10mg/",
         "Lyra Vital": "https://lyravital.com/product/5-amino-1mq",
-        "Nura Peptide": "https://nurapeptide.com/p/5-amino-1mq"
+        "Nura Peptide": "https://nurapeptide.com/p/5-amino-1mq",
+        "BioFusion Aminos": "https://biofusionaminos.com/5-amino-1mq-10mg/"
       }
     },
     {
@@ -3793,13 +3839,15 @@
       "amount_mg": 10,
       "prices": {
         "UltraLife": 135,
-        "US Peptide Labs": 110.0
+        "US Peptide Labs": 110.0,
+        "Inspira Peptides": 149
       },
       "lowest": 110.0,
       "notes": null,
       "category": "Thymosin, BPC-157 & Peptide Fragments",
       "vendor_product_urls": {
-        "US Peptide Labs": "https://uspeptidelabs.co/products/bpc-tb-nasal"
+        "US Peptide Labs": "https://uspeptidelabs.co/products/bpc-tb-nasal",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/bpc-157-tb-500-nasal-spray"
       }
     },
     {
@@ -3808,11 +3856,15 @@
       "size": "30mg/30mg",
       "amount_mg": 30,
       "prices": {
-        "UltraLife": 199
+        "UltraLife": 199,
+        "Inspira Peptides": 199
       },
       "lowest": 199,
       "notes": null,
-      "category": "Thymosin, BPC-157 & Peptide Fragments"
+      "category": "Thymosin, BPC-157 & Peptide Fragments",
+      "vendor_product_urls": {
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/bpc-157-tb-500-nasal-spray"
+      }
     },
     {
       "peptide": "KLOW (BPC-157/TB-500/GHK-Cu/KPV)",
@@ -3857,13 +3909,15 @@
       "amount_mg": 10,
       "prices": {
         "UltraLife": 99,
-        "V8 Peptides": 124.0
+        "V8 Peptides": 124.0,
+        "Inspira Peptides": 104
       },
       "lowest": 99,
       "notes": null,
       "category": "Thymosin, BPC-157 & Peptide Fragments",
       "vendor_product_urls": {
-        "V8 Peptides": "https://v8peptides.com/products/bpc-157-tb-500-wolverine-stack"
+        "V8 Peptides": "https://v8peptides.com/products/bpc-157-tb-500-wolverine-stack",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/bpc-157-tb-500-vial"
       }
     },
     {
@@ -3968,7 +4022,8 @@
         "TrustedPeps": 30,
         "Molequa": 35.9,
         "V8 Peptides": 54.0,
-        "Nura Peptide": 40.0
+        "Nura Peptide": 40.0,
+        "BioFusion Aminos": 47.0
       },
       "lowest": 21.05,
       "notes": null,
@@ -4013,7 +4068,8 @@
         "TrustedPeps": "https://trustedpeps.us/product/mt2-10mg-2/",
         "Molequa": "https://molequa.com/en/peptidy/melanotan-ii/",
         "V8 Peptides": "https://v8peptides.com/products/mt-2",
-        "Nura Peptide": "https://nurapeptide.com/p/melanotan-ii"
+        "Nura Peptide": "https://nurapeptide.com/p/melanotan-ii",
+        "BioFusion Aminos": "https://biofusionaminos.com/melanotan-ii-peptide/"
       }
     },
     {
@@ -4448,7 +4504,8 @@
         "Dynamite Research Peptides": 54.49,
         "Lyra Vital": 38.0,
         "Pristine Peptide": 45.0,
-        "Nura Peptide": 25.0
+        "Nura Peptide": 25.0,
+        "BioFusion Aminos": 47.0
       },
       "lowest": 17.99,
       "notes": null,
@@ -4469,7 +4526,8 @@
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/tb500",
         "Lyra Vital": "https://lyravital.com/product/tb-500",
         "Pristine Peptide": "https://pristinepeptide.com/product/tb-500",
-        "Nura Peptide": "https://nurapeptide.com/p/tb-500"
+        "Nura Peptide": "https://nurapeptide.com/p/tb-500",
+        "BioFusion Aminos": "https://biofusionaminos.com/tb-500-peptide/"
       }
     },
     {
@@ -4616,11 +4674,15 @@
       "size": "20mg",
       "amount_mg": 20,
       "prices": {
-        "UltraLife": 206
+        "UltraLife": 206,
+        "Inspira Peptides": 129
       },
-      "lowest": 206,
+      "lowest": 129,
       "notes": null,
-      "category": "Incretin & Metabolic-Pathway Compounds"
+      "category": "Incretin & Metabolic-Pathway Compounds",
+      "vendor_product_urls": {
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/glp-1-semaglutide-nasal-spray"
+      }
     },
     {
       "peptide": "PT-141 / Oxytocin / Tesamorelin combo",
@@ -5172,7 +5234,8 @@
         "Apex Peptides": 69.0,
         "Helion Research": 39.99,
         "Ascension Peptides": 50,
-        "Unyx Peptides": 80
+        "Unyx Peptides": 80,
+        "BioFusion Aminos": 55.0
       },
       "lowest": 39.99,
       "notes": null,
@@ -5182,7 +5245,8 @@
         "Apex Peptides": "https://cms.apexpeptideslab.com/product/tesamorelin-5-mg/?attribute_pa_size=5mg",
         "Helion Research": "https://helionresearchusa.com/product.html?sku=tsm5",
         "Ascension Peptides": "https://ascensionpeptides.com/product/tesamorelin-5mg/",
-        "Unyx Peptides": "https://unyxpeptides.com/product/tesamorelin/"
+        "Unyx Peptides": "https://unyxpeptides.com/product/tesamorelin/",
+        "BioFusion Aminos": "https://biofusionaminos.com/tesamorelin-peptide/"
       }
     },
     {
@@ -5786,7 +5850,8 @@
         "PrymaLab": 149.99,
         "Blackline Scientific": 85,
         "Voltera Sciences": 77.69,
-        "Dynamite Research Peptides": 78.49
+        "Dynamite Research Peptides": 78.49,
+        "Inspira Peptides": 292
       },
       "lowest": 59,
       "notes": null,
@@ -5803,7 +5868,8 @@
         "PrymaLab": "https://prymalab.net/product/epitalon-50mg-peptide/?attribute_package=Vial&attribute_purchase-type=One-time+Purchase",
         "Blackline Scientific": "https://blacklinescientific.com/products/epithalon-50mg",
         "Voltera Sciences": "https://volterasciences.com/product/epithalon-50mg/",
-        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/epitalon"
+        "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/epitalon",
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/epithalon"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -6651,13 +6717,15 @@
       "amount_mg": 5,
       "prices": {
         "Unyx Peptides": 35,
-        "Lyra Vital": 36.0
+        "Lyra Vital": 36.0,
+        "BioFusion Aminos": 47.0
       },
       "lowest": 35,
       "notes": null,
       "vendor_product_urls": {
         "Unyx Peptides": "https://unyxpeptides.com/product/selank/",
-        "Lyra Vital": "https://lyravital.com/product/selank"
+        "Lyra Vital": "https://lyravital.com/product/selank",
+        "BioFusion Aminos": "https://biofusionaminos.com/selank-peptide/"
       },
       "category": "Neuropeptide Analogues"
     },
@@ -6675,6 +6743,21 @@
         "Unyx Peptides": "https://unyxpeptides.com/product/semax/"
       },
       "category": "Neuropeptide Analogues"
+    },
+    {
+      "peptide": "BPC-157",
+      "format": "Vial",
+      "size": "15mg",
+      "amount_mg": 15,
+      "prices": {
+        "Inspira Peptides": 399
+      },
+      "lowest": 399,
+      "notes": null,
+      "vendor_product_urls": {
+        "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/bpc-157"
+      },
+      "category": "Thymosin, BPC-157 & Peptide Fragments"
     }
   ],
   "excluded": [
