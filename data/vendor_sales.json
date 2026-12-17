@@ -185,5 +185,17 @@
       "verified": "2026-11-24"
     }
   ],
+  "AFA Biosciences": [
+    {
+      "code": "DISCOUNT",
+      "combines_with_our_code": null,
+      "end": "2027-01-02T04:59:00Z",
+      "exclusions": "Replaces the usual 20% buyer discount on our code; the email says the code reverts to 20% after the holidays. Whether it stacks with other sales is not stated.",
+      "gives": "Holiday boost: anyone who uses our code DISCOUNT or link saves 40% (normally 20%). Already live; runs through 1 January, then back to 20%.",
+      "source": "https://afabiosciences.com (referral partner email 2026-12-14 05:14Z to the Discount Peptides inbox: \"Your code takes 40% off through the holidays\")",
+      "start": "2026-12-14T05:14:00Z",
+      "verified": "2026-12-14"
+    }
+  ],
   "_readme": "Vendor-run sale promos shown on suppliers.html as a 'Vendor sale' row, separate from our affiliate code (vendor_config.json promo_code stays OUR code). Format: {\"<vendor>\": [{\"code\": \"WEBACK30\", \"gives\": \"30% off\", \"start\": null, \"end\": null, \"exclusions\": null, \"combines_with_our_code\": null, \"source\": \"midwestpeptide.com homepage banner\", \"verified\": \"2026-09-30\"}]}. Fill fields ONLY from the vendor's own site, terms, or email; leave a field null when unconfirmed. A sale with a past 'end' (UTC, YYYY-MM-DDTHH:MM:SSZ) is hidden automatically at render time, like price_overrides expiry. Embedded into suppliers.html as const VENDOR_SALES by scripts/sync_vendor_config.py. Jackson approves every entry before it is added."
 }
