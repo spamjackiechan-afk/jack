@@ -97,6 +97,16 @@
       "source": "Helion Research email to discountspeptides@gmail.com, subject \"Helion is buy 1, get 1 free all November\", 2026-11-09 23:49Z, which states the order is still credited at our usual commission",
       "start": "2026-11-09T23:49:00Z",
       "verified": "2026-11-10"
+    },
+    {
+      "code": null,
+      "combines_with_our_code": false,
+      "end": null,
+      "exclusions": "non-peptide items. Peptides only; the lower-priced vial of each pair is free; can't be combined with any other sale or code. DISCOUNTPEPTIDES is 20% off an order with one vial; on 2 or more vials the store applies whichever saves more.",
+      "gives": "Buy 1, get 1 free on every peptide, no code",
+      "source": "Helion Research <support@helionresearchusa.com> email to discountspeptides@gmail.com, subject \"Helion is buy 1, get 1 free, no code\", 2026-12-15 22:31Z (gmail id 1a27bd50588f113e): since Dec 7 every peptide is buy 1, get 1 free, every order, no code; the lower-priced vial of each pair is free at checkout; buy 1, get 1 free can't be combined with any other sale or code; DISCOUNTPEPTIDES is 20% off an order with one vial, and on 2 or more vials the store applies whichever saves more; no end date stated; the order still counts as ours.",
+      "start": "2026-12-07T00:00:00Z",
+      "verified": "2026-12-15"
     }
   ],
   "Ares Research": [
@@ -141,6 +151,26 @@
       "source": "accounts@orbitrexpeptide.is email (reply-to affiliates@orbitrexpeptide.com), subject \"Orbitrex announcement: Hey team,\", 2026-11-19 13:08Z",
       "start": "2026-11-19T05:00:00Z",
       "verified": "2026-11-23"
+    },
+    {
+      "code": "GEMINI20",
+      "combines_with_our_code": true,
+      "end": "2026-12-15T07:59:00Z",
+      "exclusions": "GLPs are not listed on our site. Orbitrex gave no end time; we show it through the end of Dec 14 Pacific.",
+      "gives": "20% off storewide with code GEMINI20. Stacks with our code DISCOUNTS (Orbitrex says up to 55% total when affiliate and military codes are stacked). Ends Mon Dec 14.",
+      "source": "accounts@orbitrexpeptide.is affiliate community announcement email, 2026-12-10 19:02Z (gmail id 1a26155ed12fb0ae): 20% OFF storewide with code GEMINI20; starts Thursday Dec 10, ends Monday Dec 14; stackable with affiliate and military codes; up to 55% OFF when all eligible discounts are stacked.",
+      "start": "2026-12-10T08:00:00Z",
+      "verified": "2026-12-11"
+    },
+    {
+      "code": null,
+      "combines_with_our_code": true,
+      "end": null,
+      "exclusions": "Not a blanket 30% off all products. GLPs are not listed on our site.",
+      "gives": "Up to 30% off sitewide, stacks with code DISCOUNTS",
+      "source": "accounts@orbitrexpeptide.is affiliate community announcement email, 2026-12-15 19:13Z (gmail id 1a27b1fff9eddd38): Up to 30% OFF sitewide, stackable with affiliate and first responder codes; not a blanket 30% off all products; no set end date (another email will follow once an end date is confirmed).",
+      "start": "2026-12-15T19:13:00Z",
+      "verified": "2026-12-15"
     }
   ],
   "Axovera Labs": [
