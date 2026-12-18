@@ -69,12 +69,12 @@
     {
       "code": null,
       "combines_with_our_code": true,
-      "end": null,
-      "exclusions": "Supplies are excluded from the sitewide Buy 1, Get 1 Free.",
-      "gives": "Buy 1, Get 1 Free sitewide on all products except supplies. Applied automatically, no code needed, no limit. Build Your Own Kit: still Buy 1, Get 1 Free on every item, plus 10% off a 5-item kit or 15% off a 10-item kit, and a free 10ml bac water with every kit. The partner code stacks on top.",
-      "source": "partnership@volterasciences.com email, subject \"The new Voltera is site live (and it's BOGO)\", 2026-12-11 13:44Z (gmail id 1a26559bb2f74bef): BOGO sitewide on all products, supplies excluded, automatic, no code, no limit; Build Your Own Kit 10% off 5 items / 15% off 10 items plus free 10ml bac water per kit; partner code stacks; no scheduled end date.",
+      "end": "2026-12-26T05:59:00Z",
+      "exclusions": "Supplies are excluded from the sitewide Buy 1, Get 1 Free. Countdown to Christmas Daily Drop featured items are excluded from BOGO, coupon codes, and bundle tier pricing.",
+      "gives": "Buy 1, Get 1 Free sitewide on all products except supplies. Applied automatically, no code needed, no limit. Ends Dec 25 at 11:59 PM CT (9:59 PM PT). Build Your Own Kit: still Buy 1, Get 1 Free on every item, plus 10% off a 5-item kit or 15% off a 10-item kit, and a free 10ml bac water with every kit. The partner code stacks on top. Countdown to Christmas (Dec 17-25): a new 24-hour fixed-price Daily Drop each day at midnight CT, no code needed.",
+      "source": "partnership@volterasciences.com email, subject \"The new Voltera is site live (and it's BOGO)\", 2026-12-11 13:44Z (gmail id 1a26559bb2f74bef): BOGO sitewide on all products, supplies excluded, automatic, no code, no limit; Build Your Own Kit 10% off 5 items / 15% off 10 items plus free 10ml bac water per kit; partner code stacks. partnership@volterasciences.com email, subject \"Countdown to Christmas: December 17\u201325\", 2026-12-17 12:55Z (gmail id 1a284134d3c7b2aa): BOGO ends Dec 25 at 11:59 PM CT and stays active on qualifying products through the event; Countdown to Christmas Daily Drops (Dec 17-25) are a new 24-hour fixed price each day at midnight CT, no code; featured Daily Drop items are excluded from BOGO, coupon codes, and bundle tier pricing; affiliate codes still work on other eligible products in the same order. Commission confirmed in writing for BOGO and Daily Drop items.",
       "start": "2026-12-11T08:00:00Z",
-      "verified": "2026-12-11"
+      "verified": "2026-12-18"
     }
   ],
   "Helion Research": [
