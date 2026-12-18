@@ -5683,14 +5683,12 @@
       "size": "10mg",
       "amount_mg": 10,
       "prices": {
-        "Orbitrex Peptide": 99.99,
         "Quality Peptide USA": 119,
         "Dynamite Research Peptides": 188.99
       },
-      "lowest": 99.99,
+      "lowest": 119,
       "notes": null,
       "vendor_product_urls": {
-        "Orbitrex Peptide": "https://orbitrexpeptide.is/product/survodutide-10mg/",
         "Quality Peptide USA": "https://qualitypeptideusa.com/products/survodutide",
         "Dynamite Research Peptides": "https://www.dynamitepeptides.com/product/survodutide"
       },
