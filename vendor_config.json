@@ -1116,15 +1116,15 @@
     "status": "approved",
     "site_url": "https://biofusionaminos.com",
     "tracking_type": "link_plus_code",
-    "affiliate_link_base": "https://biofusionaminos.com/?ref=DISCOUNT102",
+    "affiliate_link_base": "https://biofusionaminos.com/?ref=DISCOUNTS",
     "affiliate_path_suffix": null,
-    "promo_code": "DISCOUNT102",
+    "promo_code": "DISCOUNTS",
     "payment_methods": [
       "Zelle",
       "Cash App",
       "Apple Pay"
     ],
-    "payment_note": "Prices in USD, list price before shipping and tax, default size per product on 2026-12-12. Our code DISCOUNT102 gives 10% off. Payment methods are those the site lists at checkout.",
+    "payment_note": "Prices in USD, list price before shipping and tax, default size per product on 2026-12-12. Our code DISCOUNTS gives 10% off. Payment methods are those the site lists at checkout.",
     "shipping_info": "United States only. Premium Insured Shipping $20 (free on orders over $250); Express 2-Day Air $30. Orders are usually dispatched within 24 to 48 hours of payment, with tracking.",
     "shipping_payment_researched": "2026-12-12",
     "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
