@@ -19,6 +19,16 @@
       "source": "https://peptidetitans.com",
       "start": null,
       "verified": "2026-11-05"
+    },
+    {
+      "code": null,
+      "combines_with_our_code": null,
+      "end": "2027-01-02T04:59:00Z",
+      "exclusions": "Bacteriostatic water stays at the usual code rate. Code is good for one order per customer. The free gift earns no commission. Codes do not lower the daily 50%-off item further (limit 5 per order). Card payment needs a logged-in account.",
+      "gives": "Year-end sale, Dec 23 to Jan 1 at 11:59 PM ET: our affiliate code takes 25% off (instead of its usual rate), and Mix & Match bundle savings apply first with the code on top, for up to 36% off on 10+ items. One item at 50% off every day, and a free gift with every order. Nothing to set up; the existing code and link work as before.",
+      "source": "https://peptidetitans.com (affiliate email 2026-12-22 11:58Z, \"Your code is 25% off through January 1\")",
+      "start": "2026-12-23T05:00:00Z",
+      "verified": "2026-12-22"
     }
   ],
   "True Peptides": [
@@ -89,6 +99,16 @@
       "source": "accounts@orbitrexpeptide.is affiliate community announcement email, 2026-12-15 19:13Z (gmail id 1a27b1fff9eddd38): Up to 30% OFF sitewide, stackable with affiliate and first responder codes; not a blanket 30% off all products; no set end date (another email will follow once an end date is confirmed).",
       "start": "2026-12-15T19:13:00Z",
       "verified": "2026-12-15"
+    },
+    {
+      "code": null,
+      "combines_with_our_code": true,
+      "end": "2027-01-01T07:59:00Z",
+      "exclusions": "BOGO applies to lyophilized products only; other categories get 25% off. GLPs are not listed on our site. Orbitrex gave no end time; we show it through the end of Dec 31 Pacific.",
+      "gives": "Holiday Sale through Dec 31: Buy one, get one free on all lyophilized vials; 25% off all other categories. Affiliate codes (our code DISCOUNTS) can be used on top of the sale.",
+      "source": "https://orbitrexpeptide.is (affiliate community announcement email 2026-12-22 18:51Z, \"Team heads-up: Orbitrex Holiday Sale is live\")",
+      "start": "2026-12-22T18:51:00Z",
+      "verified": "2026-12-22"
     }
   ],
   "Axovera Labs": [
