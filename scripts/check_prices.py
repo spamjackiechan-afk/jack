@@ -343,6 +343,12 @@ VENDORS = {
                                   # others) are disallowed; this checker is a plain price reader, not one of those.
                                   # Only each product's default (first JSON-LD offer) size is listed.
     },
+    "BioFusion Aminos": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-12",
+        "robots_allows": True,   # confirmed: robots.txt "User-agent: *" disallows only cart/checkout tokens, wp-admin and
+                                  # upload log dirs; product pages are allowed. Only each product's default
+                                  # (first JSON-LD offer) size is listed, on the plain product URL.
+    },
     "Certa Peptides": {
         "robots_checked_by": "Grok for Jackson, 2026-10-28",
         "robots_allows": True,   # confirmed: robots.txt is "Allow: /" and disallows only /api/, /checkout, /cart,

@@ -13,7 +13,9 @@ Run locally:   pip install playwright && playwright install chromium
 Fails on:
   * any uncaught JS error (pageerror) on index.html or suppliers.html
   * any console.error tagged [site-guard] (the in-page safety nets)
-  * homepage < MIN_CARDS product cards, or < MIN_VENDORS distinct vendor names
+  * homepage catalog lists < MIN_CARDS compounds (first page is paginated),
+    or < MIN_VENDORS distinct vendor names. The fallback list is unpaginated
+    and must still draw >= MIN_CARDS cards
   * the render safety net having kicked in (window.__DP_FALLBACK)
   * calculator.html existing again, or any public page containing calculator
     markup or a /calculator link. The reconstitution/dosing calculator was
@@ -151,9 +153,10 @@ def check_no_news(page, root, filename, problems):
 
 
 # "13 vendors", "13 suppliers", "Across 13 Vendors", "13\nSUPPLIERS" (About
-# stats strip). Per-product counts on the homepage cards ("4 vendors compared")
-# are not site-wide claims and are skipped, and so is the daily price-drop
-# banner ("8 prices cut across 2 vendors"), which counts vendors with cuts.
+# stats strip). Per-product counts on the homepage cards (".vendor-count",
+# e.g. "5 vendors", or the older "4 vendors compared") are not site-wide
+# claims and are skipped, and so is the daily price-drop banner
+# ("8 prices cut across 2 vendors"), which counts vendors with cuts.
 NUMBER_WORDS = {w: i for i, w in enumerate(
     "zero one two three four five six seven eight nine ten eleven twelve thirteen "
     "fourteen fifteen sixteen seventeen eighteen nineteen twenty".split())}
@@ -403,9 +406,23 @@ def main():
             "els => [...new Set(els.map(e => (e.childNodes[0] && e.childNodes[0].textContent || '').split(' \u00b7 ')[0].trim()).filter(Boolean))].sort()")
         rows = page.locator("#index .price-row").count()
         fallback = page.evaluate("Boolean(window.__DP_FALLBACK)")
-        notes.append(f"homepage: {cards} product cards, {rows} price rows, {len(vendors)} vendors, fallback={fallback}")
+        # The catalogue paginates (PAGE_SIZE = 12). "Showing 1–12 of N compounds"
+        # is the full count; the fallback list does not paginate.
+        showing = ""
+        if page.locator("#catalogShowing").count():
+            showing = page.locator("#catalogShowing").inner_text()
+        shown = re.search(r"Showing\s+(\d+)\s*[\u2013-]\s*(\d+)\s+of\s+(\d+)", showing)
+        catalog_total = int(shown.group(3)) if shown else None
+        notes.append(f"homepage: {cards} product cards, {rows} price rows, {len(vendors)} vendors, fallback={fallback}"
+                     + (f", catalog={catalog_total}" if catalog_total is not None else ""))
         notes.append("vendors: " + ", ".join(vendors))
-        if cards < MIN_CARDS:
+        if catalog_total is not None and not args.expect_fallback:
+            visible = int(shown.group(2)) - int(shown.group(1)) + 1
+            if catalog_total < MIN_CARDS:
+                problems.append(f"index.html: catalog lists {catalog_total} compounds (min {MIN_CARDS})")
+            if cards != visible:
+                problems.append(f"index.html: showing line says {visible} cards on this page, rendered {cards}")
+        elif cards < MIN_CARDS:
             problems.append(f"index.html: only {cards} product cards rendered (min {MIN_CARDS})")
         if len(vendors) < MIN_VENDORS:
             problems.append(f"index.html: only {len(vendors)} vendor names rendered (min {MIN_VENDORS}): {vendors}")
@@ -467,7 +484,17 @@ def main():
             problems.append("index.html: could not read the vendor count from the DATA line")
         else:
             check_vendor_count_raw(root, "index.html", vendor_count, problems)
-            check_vendor_count(page.inner_text("body"), "index.html (rendered page)", vendor_count, problems)
+            # Hide per-card ".vendor-count" labels ("5 vendors") before the
+            # site-wide count check. innerText drops display:none nodes.
+            rendered_counts = page.evaluate("""() => {
+              const els = [...document.querySelectorAll('.vendor-count')];
+              const prev = els.map(el => el.style.display);
+              els.forEach(el => { el.style.display = 'none'; });
+              const text = document.body.innerText;
+              els.forEach((el, i) => { el.style.display = prev[i]; });
+              return text;
+            }""")
+            check_vendor_count(rendered_counts, "index.html (rendered page)", vendor_count, problems)
         page.close()
 
         # ---- suppliers.html
