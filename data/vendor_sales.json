@@ -72,7 +72,7 @@
       "end": "2026-12-26T05:59:00Z",
       "exclusions": "Supplies are excluded from the sitewide Buy 1, Get 1 Free. Countdown to Christmas Daily Drop featured items are excluded from BOGO, coupon codes, and bundle tier pricing.",
       "gives": "Buy 1, Get 1 Free sitewide on all products except supplies. Applied automatically, no code needed, no limit. Ends Dec 25 at 11:59 PM CT (9:59 PM PT). Build Your Own Kit: still Buy 1, Get 1 Free on every item, plus 10% off a 5-item kit or 15% off a 10-item kit, and a free 10ml bac water with every kit. The partner code stacks on top. Countdown to Christmas (Dec 17-25): a new 24-hour fixed-price Daily Drop each day at midnight CT, no code needed.",
-      "source": "partnership@volterasciences.com email, subject \"The new Voltera is site live (and it's BOGO)\", 2026-12-11 13:44Z (gmail id 1a26559bb2f74bef): BOGO sitewide on all products, supplies excluded, automatic, no code, no limit; Build Your Own Kit 10% off 5 items / 15% off 10 items plus free 10ml bac water per kit; partner code stacks. partnership@volterasciences.com email, subject \"Countdown to Christmas: December 17\u201325\", 2026-12-17 12:55Z (gmail id 1a284134d3c7b2aa): BOGO ends Dec 25 at 11:59 PM CT and stays active on qualifying products through the event; Countdown to Christmas Daily Drops (Dec 17-25) are a new 24-hour fixed price each day at midnight CT, no code; featured Daily Drop items are excluded from BOGO, coupon codes, and bundle tier pricing; affiliate codes still work on other eligible products in the same order. Commission confirmed in writing for BOGO and Daily Drop items.",
+      "source": "partnership@volterasciences.com email, subject \"The new Voltera is site live (and it's BOGO)\", 2026-12-11 13:44Z (gmail id 1a26559bb2f74bef): BOGO sitewide on all products, supplies excluded, automatic, no code, no limit; Build Your Own Kit 10% off 5 items / 15% off 10 items plus free 10ml bac water per kit; partner code stacks. partnership@volterasciences.com email, subject \"Countdown to Christmas: December 17–25\", 2026-12-17 12:55Z (gmail id 1a284134d3c7b2aa): BOGO ends Dec 25 at 11:59 PM CT and stays active on qualifying products through the event; Countdown to Christmas Daily Drops (Dec 17-25) are a new 24-hour fixed price each day at midnight CT, no code; featured Daily Drop items are excluded from BOGO, coupon codes, and bundle tier pricing; affiliate codes still work on other eligible products in the same order. Commission confirmed in writing for BOGO and Daily Drop items.",
       "start": "2026-12-11T08:00:00Z",
       "verified": "2026-12-18"
     }
@@ -173,6 +173,18 @@
       "source": "axoveralabs.com partner email \"The holiday sale is live: here's what to share\" (2026-11-24)",
       "start": "2026-11-24T05:00:00Z",
       "verified": "2026-11-24"
+    }
+  ],
+  "Backroad Aminos": [
+    {
+      "code": null,
+      "combines_with_our_code": true,
+      "end": "2026-12-26T04:59:00Z",
+      "exclusions": "Discounts are applied sequentially, not added together. Bulk discounts apply to eligible research products and kits. No end date stated. Buy 2, Get 1 FREE needs two of the exact same vial and strength. Per the Dec 22 email both promotions and the 15% code boost run through Dec 25 (end time not stated; recorded as end of day Eastern).",
+      "gives": "Season of Savings (from Dec 7): 35% off sitewide, applied automatically (up from the everyday 25%). Our affiliate code still takes an extra 10% on top and stacks with the everyday bulk discounts (3-pack extra 5%, 5-pack extra 10%, 10-pack extra 20%) and Build-A-Kit. Stated totals off original retail with the code: single vial 41.5%, 3-pack 44.43%, 5-pack 47.35%, 10-pack 53.2%. Dec 14 Christmas edition adds Buy 2, Get 1 FREE on identical research vials (the free third vial is added automatically; same vial and strength, no mixing). It runs alongside the 35% off on other eligible products but cannot be combined with the 35% on the same vials; the affiliate code's extra 10% stacks with either. Dec 22 affiliate update: our affiliate code is boosted to an extra 15% off (up from 10%) through Christmas Day, Dec 25, and still stacks with both the Buy 2, Get 1 Free and the 35% off promotions.",
+      "source": "https://backroadaminos.com (affiliate announcement email 2026-12-07 02:49Z and Season of Savings launch email 2026-12-07 13:18Z, both to the Discount Peptides inbox); Christmas edition email 2026-12-14 14:07Z; affiliate announcement email 2026-12-22 15:00Z (\"Your Codes Are Now 15% OFF Through Christmas!\")",
+      "start": "2026-12-07T05:00:00Z",
+      "verified": "2026-12-22"
     }
   ],
   "_readme": "Vendor-run sale promos shown on suppliers.html as a 'Vendor sale' row, separate from our affiliate code (vendor_config.json promo_code stays OUR code). Format: {\"<vendor>\": [{\"code\": \"WEBACK30\", \"gives\": \"30% off\", \"start\": null, \"end\": null, \"exclusions\": null, \"combines_with_our_code\": null, \"source\": \"midwestpeptide.com homepage banner\", \"verified\": \"2026-09-30\"}]}. Fill fields ONLY from the vendor's own site, terms, or email; leave a field null when unconfirmed. A sale with a past 'end' (UTC, YYYY-MM-DDTHH:MM:SSZ) is hidden automatically at render time, like price_overrides expiry. Embedded into suppliers.html as const VENDOR_SALES by scripts/sync_vendor_config.py. Jackson approves every entry before it is added."
