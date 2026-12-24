@@ -349,6 +349,12 @@ VENDORS = {
                                   # upload log dirs; product pages are allowed. Only each product's default
                                   # (first JSON-LD offer) size is listed, on the plain product URL.
     },
+    "Merit Sciences": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-24",
+        "robots_allows": True,   # confirmed: robots.txt allows / for all agents including named AI crawlers and disallows only
+                                  # api, admin, cart, checkout, orders and login/portal paths; /products/<slug> pages are allowed.
+                                  # Single-vial price per product page (one page per size); multi-pack discounts are excluded.
+    },
     "Certa Peptides": {
         "robots_checked_by": "Grok for Jackson, 2026-10-28",
         "robots_allows": True,   # confirmed: robots.txt is "Allow: /" and disallows only /api/, /checkout, /cart,
