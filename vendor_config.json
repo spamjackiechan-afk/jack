@@ -1143,5 +1143,24 @@
     "shipping_payment_researched": "2026-12-24",
     "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
     "code_discount_pct": 15
+  },
+  "Bionova Peptides": {
+    "status": "approved",
+    "site_url": "https://bionovaclub.com",
+    "tracking_type": "link",
+    "affiliate_link_base": "https://bionovapeptides.com?fpr=discount-c2e0e8",
+    "affiliate_path_suffix": null,
+    "promo_code": null,
+    "payment_methods": [
+      "Credit and debit cards",
+      "Zelle",
+      "Cash App",
+      "USDT"
+    ],
+    "payment_note": "Prices in USD, list price before shipping and tax, per product page on 2026-12-24. Referred customers get 10% off, but the code in the welcome email was an unfilled template, so no code is listed and prices are shown without it.",
+    "shipping_info": "United States only. Free standard shipping on orders of $70 or more; below that the rate is shown at checkout. US delivery takes 3 to 5 business days, with tracking.",
+    "shipping_payment_researched": "2026-12-24",
+    "code_disclosure": "I earn a commission when you buy through my link. For laboratory research use only. Not for human or veterinary use.",
+    "code_discount_pct": null
   }
 }

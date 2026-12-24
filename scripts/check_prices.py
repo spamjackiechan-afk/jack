@@ -355,6 +355,11 @@ VENDORS = {
                                   # api, admin, cart, checkout, orders and login/portal paths; /products/<slug> pages are allowed.
                                   # Single-vial price per product page (one page per size); multi-pack discounts are excluded.
     },
+    "Bionova Peptides": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-24",
+        "robots_allows": True,   # confirmed: bionovaclub.com robots.txt is "User-agent: *" Allow: / and disallows only /api/ and /admin/;
+                                  # /product/<slug> pages are allowed. bionovapeptides.com redirects to bionovaclub.com.
+    },
     "Certa Peptides": {
         "robots_checked_by": "Grok for Jackson, 2026-10-28",
         "robots_allows": True,   # confirmed: robots.txt is "Allow: /" and disallows only /api/, /checkout, /cart,
