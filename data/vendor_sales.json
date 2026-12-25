@@ -69,12 +69,12 @@
     {
       "code": null,
       "combines_with_our_code": true,
-      "end": "2026-12-26T05:59:00Z",
+      "end": "2027-01-01T05:59:00Z",
       "exclusions": "Supplies are excluded from the sitewide Buy 1, Get 1 Free. Countdown to Christmas Daily Drop featured items are excluded from BOGO, coupon codes, and bundle tier pricing.",
-      "gives": "Buy 1, Get 1 Free sitewide on all products except supplies. Applied automatically, no code needed, no limit. Ends Dec 25 at 11:59 PM CT (9:59 PM PT). Build Your Own Kit: still Buy 1, Get 1 Free on every item, plus 10% off a 5-item kit or 15% off a 10-item kit, and a free 10ml bac water with every kit. The partner code stacks on top. Countdown to Christmas (Dec 17-25): a new 24-hour fixed-price Daily Drop each day at midnight CT, no code needed.",
-      "source": "partnership@volterasciences.com email, subject \"The new Voltera is site live (and it's BOGO)\", 2026-12-11 13:44Z (gmail id 1a26559bb2f74bef): BOGO sitewide on all products, supplies excluded, automatic, no code, no limit; Build Your Own Kit 10% off 5 items / 15% off 10 items plus free 10ml bac water per kit; partner code stacks. partnership@volterasciences.com email, subject \"Countdown to Christmas: December 17–25\", 2026-12-17 12:55Z (gmail id 1a284134d3c7b2aa): BOGO ends Dec 25 at 11:59 PM CT and stays active on qualifying products through the event; Countdown to Christmas Daily Drops (Dec 17-25) are a new 24-hour fixed price each day at midnight CT, no code; featured Daily Drop items are excluded from BOGO, coupon codes, and bundle tier pricing; affiliate codes still work on other eligible products in the same order. Commission confirmed in writing for BOGO and Daily Drop items.",
+      "gives": "Buy 1, Get 1 Free sitewide on all products except supplies. Applied automatically, no code needed, no limit. Extended through Dec 31 (partner email Dec 25; end time not stated, assumed 11:59 PM CT). Build Your Own Kit: still Buy 1, Get 1 Free on every item, plus 10% off a 5-item kit or 15% off a 10-item kit, and a free 10ml bac water with every kit. The partner code and an additional 5% for eligible payment types stack on top.",
+      "source": "partnership@volterasciences.com email, subject \"The new Voltera is site live (and it's BOGO)\", 2026-12-11 13:44Z (gmail id 1a26559bb2f74bef): BOGO sitewide on all products, supplies excluded, automatic, no code, no limit; Build Your Own Kit 10% off 5 items / 15% off 10 items plus free 10ml bac water per kit; partner code stacks. partnership@volterasciences.com email, subject \"Countdown to Christmas: December 17–25\", 2026-12-17 12:55Z (gmail id 1a284134d3c7b2aa): BOGO ends Dec 25 at 11:59 PM CT and stays active on qualifying products through the event; Countdown to Christmas Daily Drops (Dec 17-25) are a new 24-hour fixed price each day at midnight CT, no code; featured Daily Drop items are excluded from BOGO, coupon codes, and bundle tier pricing; affiliate codes still work on other eligible products in the same order. Commission confirmed in writing for BOGO and Daily Drop items. partnership@volterasciences.com email, subject \"Re: Countdown to Christmas: December 17–25\", 2026-12-25 15:32Z (gmail id 1a2add52bcb52853): BOGO extended through December 31; partner code and additional 5% for eligible payment types stack on top.",
       "start": "2026-12-11T08:00:00Z",
-      "verified": "2026-12-18"
+      "verified": "2026-12-25"
     }
   ],
   "Helion Research": [
@@ -133,6 +133,18 @@
       "source": "https://offlinepeptides.com",
       "start": "2026-12-01T15:27:00Z",
       "verified": "2026-12-03"
+    }
+  ],
+  "Quality Peptide USA": [
+    {
+      "code": null,
+      "combines_with_our_code": true,
+      "end": "2027-01-01T04:59:00Z",
+      "exclusions": "Promotions do not stack with each other; the larger eligible promotion wins. Our code's extra 10% applies sequentially to the remaining merchandise balance after the promotion (percentages are not added). End time not stated; assumed end of day Dec 31 Eastern.",
+      "gives": "Santa's Sleigh Overload: 40% off selected products and 25% off everything else through Dec 31. New customers get an automatic first-order 40% off (up to $100 savings per order). Our code W3TQAJ55 takes an extra 10% off the remaining balance after the promotion.",
+      "source": "https://qualitypeptideusa.com support@qualitypeptideusa.com partner email, subject \"Merry Christmas — let’s grow together in the New Year\", 2026-12-24 21:31Z (gmail id 1a2a9f717d06a8cb); sale details also in the vendor's Dec 22 newsletter.",
+      "start": null,
+      "verified": "2026-12-25"
     }
   ],
   "_readme": "Vendor-run sale promos shown on suppliers.html as a 'Vendor sale' row, separate from our affiliate code (vendor_config.json promo_code stays OUR code). Format: {\"<vendor>\": [{\"code\": \"WEBACK30\", \"gives\": \"30% off\", \"start\": null, \"end\": null, \"exclusions\": null, \"combines_with_our_code\": null, \"source\": \"midwestpeptide.com homepage banner\", \"verified\": \"2026-09-30\"}]}. Fill fields ONLY from the vendor's own site, terms, or email; leave a field null when unconfirmed. A sale with a past 'end' (UTC, YYYY-MM-DDTHH:MM:SSZ) is hidden automatically at render time, like price_overrides expiry. Embedded into suppliers.html as const VENDOR_SALES by scripts/sync_vendor_config.py. Jackson approves every entry before it is added."
