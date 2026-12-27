@@ -575,7 +575,8 @@
         "V8 Peptides": 69.0,
         "Inspira Peptides": 89,
         "Merit Sciences": 60.99,
-        "Bionova Peptides": 40.0
+        "Bionova Peptides": 40.0,
+        "Mizan": 27.0
       },
       "lowest": 25.99,
       "notes": null,
@@ -625,7 +626,8 @@
         "V8 Peptides": "https://v8peptides.com/products/bpc-157-research-peptide",
         "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/bpc-157-vial",
         "Merit Sciences": "https://meritsciences.com/products/bpc-157-10mg",
-        "Bionova Peptides": "https://bionovaclub.com/product/bpc-157-10mg"
+        "Bionova Peptides": "https://bionovaclub.com/product/bpc-157-10mg",
+        "Mizan": "https://mizansupply.com/product/bpc-157/"
       },
       "category": "Thymosin, BPC-157 & Peptide Fragments"
     },
@@ -820,7 +822,8 @@
         "Pristine Peptide": 50.0,
         "Inspira Peptides": 94,
         "BioFusion Aminos": 59.0,
-        "Bionova Peptides": 35.0
+        "Bionova Peptides": 35.0,
+        "Mizan": 19.0
       },
       "lowest": 18.99,
       "notes": null,
@@ -871,7 +874,8 @@
         "Pristine Peptide": "https://pristinepeptide.com/product/ghk-cu",
         "Inspira Peptides": "https://v0-inspira-peptides.vercel.app/products/ghk-cu-copper-peptide-vial",
         "BioFusion Aminos": "https://biofusionaminos.com/ghk-cu-peptide/",
-        "Bionova Peptides": "https://bionovaclub.com/product/ghk-cu-50mg"
+        "Bionova Peptides": "https://bionovaclub.com/product/ghk-cu-50mg",
+        "Mizan": "https://mizansupply.com/product/ghk-cu/"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -1108,7 +1112,8 @@
         "Sparta Labs": 45,
         "Certa Peptides": 25.49,
         "PrymaLab": 39.99,
-        "Lyra Vital": 39.0
+        "Lyra Vital": 39.0,
+        "Mizan": 22.0
       },
       "lowest": 14.99,
       "notes": null,
@@ -1126,7 +1131,8 @@
         "Sparta Labs": "https://spartalabs.net/us/products/kisspeptin-10",
         "Certa Peptides": "https://certapeptides.com/shop/kisspeptin-10?variant=906",
         "PrymaLab": "https://prymalab.net/product/kisspeptin-10-5mg-peptide/?attribute_package=Vial&attribute_purchase-type=One-time+Purchase",
-        "Lyra Vital": "https://lyravital.com/product/kisspeptin-10"
+        "Lyra Vital": "https://lyravital.com/product/kisspeptin-10",
+        "Mizan": "https://mizansupply.com/product/kisspeptin/"
       },
       "category": "Melanocortin & HPG-Axis Compounds"
     },
@@ -1242,7 +1248,8 @@
         "TrustedPeps": 30,
         "Lyra Vital": 49.0,
         "Nura Peptide": 45.0,
-        "BioFusion Aminos": 55.0
+        "BioFusion Aminos": 55.0,
+        "Mizan": 27.0
       },
       "lowest": 25.25,
       "notes": null,
@@ -1291,7 +1298,8 @@
         "TrustedPeps": "https://trustedpeps.us/product/kpv-10mg-2/",
         "Lyra Vital": "https://lyravital.com/product/kpv",
         "Nura Peptide": "https://nurapeptide.com/p/kpv",
-        "BioFusion Aminos": "https://biofusionaminos.com/kpv-10mg/"
+        "BioFusion Aminos": "https://biofusionaminos.com/kpv-10mg/",
+        "Mizan": "https://mizansupply.com/product/kpv/"
       },
       "category": "Thymosin, BPC-157 & Peptide Fragments"
     },
@@ -1403,9 +1411,10 @@
         "Lyra Vital": 49.0,
         "Pristine Peptide": 50.0,
         "Nura Peptide": 45.0,
-        "BioFusion Aminos": 79.0
+        "BioFusion Aminos": 79.0,
+        "Mizan": 27.0
       },
-      "lowest": 27.55,
+      "lowest": 27.0,
       "notes": null,
       "vendor_product_urls": {
         "Licensed Peptides": "https://licensedpeptides.com/product/mots-c/",
@@ -1457,7 +1466,8 @@
         "Lyra Vital": "https://lyravital.com/product/mots-c",
         "Pristine Peptide": "https://pristinepeptide.com/product/mots-c",
         "Nura Peptide": "https://nurapeptide.com/p/mots-c",
-        "BioFusion Aminos": "https://biofusionaminos.com/mots-c-peptide/"
+        "BioFusion Aminos": "https://biofusionaminos.com/mots-c-peptide/",
+        "Mizan": "https://mizansupply.com/product/mots-c/"
       },
       "category": "Mitochondrial Peptides, Bioregulators & Cofactors"
     },
@@ -4416,7 +4426,8 @@
         "Pristine Peptide": 135.0,
         "Nura Peptide": 109.0,
         "Merit Sciences": 174.99,
-        "Bionova Peptides": 99.0
+        "Bionova Peptides": 99.0,
+        "Mizan": 64.0
       },
       "lowest": 62.22,
       "notes": null,
@@ -4461,7 +4472,8 @@
         "Pristine Peptide": "https://pristinepeptide.com/product/klow",
         "Nura Peptide": "https://nurapeptide.com/p/klow",
         "Merit Sciences": "https://meritsciences.com/products/bpc157-ghk-cu-50-tb500-kpv-klow-80mg",
-        "Bionova Peptides": "https://bionovaclub.com/product/klow"
+        "Bionova Peptides": "https://bionovaclub.com/product/klow",
+        "Mizan": "https://mizansupply.com/product/klow/"
       }
     },
     {
@@ -4659,9 +4671,10 @@
         "Backroad Aminos": 59.26,
         "Voltera Sciences": 62.99,
         "Merit Sciences": 99.99,
-        "Bionova Peptides": 100.0
+        "Bionova Peptides": 100.0,
+        "Mizan": 48.0
       },
-      "lowest": 59.26,
+      "lowest": 48.0,
       "notes": null,
       "category": "Thymosin, BPC-157 & Peptide Fragments",
       "vendor_product_urls": {
@@ -4672,7 +4685,8 @@
         "Backroad Aminos": "https://backroadaminos.com/product/wolverine-bpc-157-tb-500/?attribute_pa_dosage=10-10mg",
         "Voltera Sciences": "https://volterasciences.com/product/bpc-157-tb-500/",
         "Merit Sciences": "https://meritsciences.com/products/bpc-10mg-tb-10mg-wolverine-20mg",
-        "Bionova Peptides": "https://bionovaclub.com/product/bpc-157-tb-500-blend-wolverine"
+        "Bionova Peptides": "https://bionovaclub.com/product/bpc-157-tb-500-blend-wolverine",
+        "Mizan": "https://mizansupply.com/product/bpc-157-tb-4/"
       }
     },
     {
@@ -4918,9 +4932,10 @@
         "Lyra Vital": 64.0,
         "Nura Peptide": 70.0,
         "Merit Sciences": 86.99,
-        "Bionova Peptides": 75.0
+        "Bionova Peptides": 75.0,
+        "Mizan": 47.0
       },
-      "lowest": 48.99,
+      "lowest": 47.0,
       "notes": null,
       "category": "GH Secretagogues & IGF-Axis Peptides",
       "vendor_product_urls": {
@@ -4965,7 +4980,8 @@
         "Lyra Vital": "https://lyravital.com/product/tesamorelin",
         "Nura Peptide": "https://nurapeptide.com/p/tesamorelin",
         "Merit Sciences": "https://meritsciences.com/products/th9507",
-        "Bionova Peptides": "https://bionovaclub.com/product/tesamorelin-10mg"
+        "Bionova Peptides": "https://bionovaclub.com/product/tesamorelin-10mg",
+        "Mizan": "https://mizansupply.com/product/tesamorelin/"
       }
     },
     {
@@ -5441,9 +5457,10 @@
         "Midwest Peptide": 79.99,
         "Orbitrex Peptide": 89.99,
         "Backroad Aminos": 67.0,
-        "Blackline Scientific": 90
+        "Blackline Scientific": 90,
+        "Mizan": 66.0
       },
-      "lowest": 67.0,
+      "lowest": 66.0,
       "notes": null,
       "category": "GH Secretagogues & IGF-Axis Peptides",
       "vendor_product_urls": {
@@ -5451,7 +5468,8 @@
         "Royal Peptides": "https://royal-peptides.com/shop/tesamorelin-ipamorelin-blend/",
         "Orbitrex Peptide": "https://orbitrexpeptide.is/product/somatopulse/",
         "Backroad Aminos": "https://backroadaminos.com/product/shredder-tesamorelin-ipamorelin-10mg-3mg/",
-        "Blackline Scientific": "https://blacklinescientific.com/products/tesa-10mg-ipa-3mg-blend"
+        "Blackline Scientific": "https://blacklinescientific.com/products/tesa-10mg-ipa-3mg-blend",
+        "Mizan": "https://mizansupply.com/product/tesamorelin-ipamorelin/"
       }
     },
     {
@@ -5727,9 +5745,10 @@
         "Elytra Labs": 30.0,
         "Ascension Peptides": 60,
         "Optimum ReGen Peptides": 41.4,
-        "Voltera Sciences": 34.99
+        "Voltera Sciences": 34.99,
+        "Mizan": 28.0
       },
-      "lowest": 29.99,
+      "lowest": 28.0,
       "notes": null,
       "vendor_product_urls": {
         "Midwest Peptide": "https://midwestpeptide.com/products/dsip",
@@ -5747,7 +5766,8 @@
         "Elytra Labs": "https://elytralabs.shop/product-ds10",
         "Ascension Peptides": "https://ascensionpeptides.com/product/dsip-10mg/",
         "Optimum ReGen Peptides": "https://www.optimumregenpeptides.com/peptide/dsip",
-        "Voltera Sciences": "https://volterasciences.com/product/dsip/"
+        "Voltera Sciences": "https://volterasciences.com/product/dsip/",
+        "Mizan": "https://mizansupply.com/product/dsip/"
       },
       "category": "Neuropeptide Analogues"
     },

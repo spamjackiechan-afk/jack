@@ -1162,5 +1162,19 @@
     "shipping_payment_researched": "2026-12-24",
     "code_disclosure": "I earn a commission when you buy through my link. For laboratory research use only. Not for human or veterinary use.",
     "code_discount_pct": null
+  },
+  "Mizan": {
+    "status": "approved",
+    "site_url": "https://mizansupply.com",
+    "tracking_type": "link_plus_code",
+    "affiliate_link_base": "https://mizansupply.com/?ref=DISCOUNTSPEP",
+    "affiliate_path_suffix": null,
+    "promo_code": "DISCOUNTSPEP",
+    "payment_methods": null,
+    "payment_note": "Prices in USD, regular single-vial price before shipping and tax, per product page on 2026-12-27. The site was showing a sitewide sale (about 15% off) and volume discounts that day; neither is in these prices. Our code DISCOUNTSPEP gives 10% off. The site says ordering is for account holders, and does not list its payment methods publicly.",
+    "shipping_info": "United States only. Free standard shipping on orders of $200 or more after discounts; standard delivery is estimated at 3 to 5 business days, with faster options at checkout.",
+    "shipping_payment_researched": "2026-12-27",
+    "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
+    "code_discount_pct": 10
   }
 }

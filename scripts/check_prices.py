@@ -360,6 +360,12 @@ VENDORS = {
         "robots_allows": True,   # confirmed: bionovaclub.com robots.txt is "User-agent: *" Allow: / and disallows only /api/ and /admin/;
                                   # /product/<slug> pages are allowed. bionovapeptides.com redirects to bionovaclub.com.
     },
+    "Mizan": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-27",
+        "robots_allows": True,   # confirmed: robots.txt "User-agent: *" disallows only wc-logs/transient/uploads paths, add-to-cart
+                                  # query URLs and wp-admin; /product/<slug>/ pages are allowed. Regular (struck-through) price is used,
+                                  # not the sale price shown beside it.
+    },
     "Certa Peptides": {
         "robots_checked_by": "Grok for Jackson, 2026-10-28",
         "robots_allows": True,   # confirmed: robots.txt is "Allow: /" and disallows only /api/, /checkout, /cart,
