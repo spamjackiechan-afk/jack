@@ -147,5 +147,17 @@
       "verified": "2026-12-25"
     }
   ],
+  "Lyra Vital": [
+    {
+      "code": "BLOWOUT40",
+      "combines_with_our_code": false,
+      "end": "2027-01-04T04:59:00Z",
+      "exclusions": "Sale code replaces our code DISCOUNTS at checkout (not stacked); the sale is still credited to us when the shopper arrives through our link. Works for guests and returning buyers.",
+      "gives": "Year-end sale: 40% off every compound and every size with code BLOWOUT40, through Sunday Jan 3 at 11:59 PM ET. Example prices with the code: Retatrutide 10mg $41.40 (from $69), Tirzepatide 10mg $38.40 (from $64), Semaglutide 10mg $32.40 (from $54). Our regular code DISCOUNTS keeps working after the sale.",
+      "source": "https://lyravital.com support@lyravital.com partner email, subject \"For your readers: 40% off everything at Lyra Vital through Sunday\", 2026-12-30 13:17Z (gmail id 1a2c7196efbd2c26): code BLOWOUT40 40% off every compound and size through Sun Jan 3 11:59 PM ET; credit stays with our link even though the reader uses BLOWOUT40 instead of DISCOUNTS.",
+      "start": "2026-12-30T13:17:00Z",
+      "verified": "2026-12-30"
+    }
+  ],
   "_readme": "Vendor-run sale promos shown on suppliers.html as a 'Vendor sale' row, separate from our affiliate code (vendor_config.json promo_code stays OUR code). Format: {\"<vendor>\": [{\"code\": \"WEBACK30\", \"gives\": \"30% off\", \"start\": null, \"end\": null, \"exclusions\": null, \"combines_with_our_code\": null, \"source\": \"midwestpeptide.com homepage banner\", \"verified\": \"2026-09-30\"}]}. Fill fields ONLY from the vendor's own site, terms, or email; leave a field null when unconfirmed. A sale with a past 'end' (UTC, YYYY-MM-DDTHH:MM:SSZ) is hidden automatically at render time, like price_overrides expiry. Embedded into suppliers.html as const VENDOR_SALES by scripts/sync_vendor_config.py. Jackson approves every entry before it is added."
 }
