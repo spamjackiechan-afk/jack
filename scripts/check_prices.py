@@ -366,6 +366,12 @@ VENDORS = {
                                   # query URLs and wp-admin; /product/<slug>/ pages are allowed. Regular (struck-through) price is used,
                                   # not the sale price shown beside it.
     },
+    "Nexen Compounds": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-31",
+        "robots_allows": True,   # confirmed: robots.txt "User-agent: *" disallows only wc-logs/transient/uploads paths, add-to-cart
+                                  # query URLs and wp-admin; /product/<slug>/ pages are allowed. Regular (struck-through) price is used,
+                                  # not the small automatic sale price shown beside it. The site shows an age/researcher gate on first visit.
+    },
     "Certa Peptides": {
         "robots_checked_by": "Grok for Jackson, 2026-10-28",
         "robots_allows": True,   # confirmed: robots.txt is "Allow: /" and disallows only /api/, /checkout, /cart,
