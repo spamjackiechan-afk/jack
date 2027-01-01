@@ -1176,5 +1176,19 @@
     "shipping_payment_researched": "2026-12-27",
     "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
     "code_discount_pct": 10
+  },
+  "Nexen Compounds": {
+    "status": "approved",
+    "site_url": "https://nexencompounds.com",
+    "tracking_type": "link_plus_code",
+    "affiliate_link_base": "https://nexencompounds.com/?coupon=DISCOUNTS",
+    "affiliate_path_suffix": null,
+    "promo_code": "DISCOUNTS",
+    "payment_methods": null,
+    "payment_note": "Prices in USD, regular single-vial price before shipping and tax, per product page on 2026-12-31. The site was showing small automatic sale prices and kit discounts that day; neither is in these prices. Our code DISCOUNTS gives 10% off. The site does not list its payment methods publicly.",
+    "shipping_info": "United States only, shipped from California by UPS. Orders placed before 3 PM Pacific can ship the same day; orders are typically processed within 1 to 2 business days.",
+    "shipping_payment_researched": "2026-12-31",
+    "code_disclosure": "I earn a commission when you use my code or link. For laboratory research use only. Not for human or veterinary use.",
+    "code_discount_pct": 10
   }
 }
