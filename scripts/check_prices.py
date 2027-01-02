@@ -349,6 +349,29 @@ VENDORS = {
                                   # upload log dirs; product pages are allowed. Only each product's default
                                   # (first JSON-LD offer) size is listed, on the plain product URL.
     },
+    "Merit Sciences": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-24",
+        "robots_allows": True,   # confirmed: robots.txt allows / for all agents including named AI crawlers and disallows only
+                                  # api, admin, cart, checkout, orders and login/portal paths; /products/<slug> pages are allowed.
+                                  # Single-vial price per product page (one page per size); multi-pack discounts are excluded.
+    },
+    "Bionova Peptides": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-24",
+        "robots_allows": True,   # confirmed: bionovaclub.com robots.txt is "User-agent: *" Allow: / and disallows only /api/ and /admin/;
+                                  # /product/<slug> pages are allowed. bionovapeptides.com redirects to bionovaclub.com.
+    },
+    "Mizan": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-27",
+        "robots_allows": True,   # confirmed: robots.txt "User-agent: *" disallows only wc-logs/transient/uploads paths, add-to-cart
+                                  # query URLs and wp-admin; /product/<slug>/ pages are allowed. Regular (struck-through) price is used,
+                                  # not the sale price shown beside it.
+    },
+    "Nexen Compounds": {
+        "robots_checked_by": "Claude (Vendor adder) for Jackson, 2026-12-31",
+        "robots_allows": True,   # confirmed: robots.txt "User-agent: *" disallows only wc-logs/transient/uploads paths, add-to-cart
+                                  # query URLs and wp-admin; /product/<slug>/ pages are allowed. Regular (struck-through) price is used,
+                                  # not the small automatic sale price shown beside it. The site shows an age/researcher gate on first visit.
+    },
     "Certa Peptides": {
         "robots_checked_by": "Grok for Jackson, 2026-10-28",
         "robots_allows": True,   # confirmed: robots.txt is "Allow: /" and disallows only /api/, /checkout, /cart,
